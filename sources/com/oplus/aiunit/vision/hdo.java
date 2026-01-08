@@ -1,0 +1,10 @@
+package com.oplus.aiunit.vision;
+
+import android.content.Context;
+import android.content.Intent;
+import com.heytap.msp.push.mode.BaseMode;
+
+/* loaded from: classes6.dex */
+public interface hdo<T> {
+    BaseMode a(Context context, int i, Intent intent);
+}

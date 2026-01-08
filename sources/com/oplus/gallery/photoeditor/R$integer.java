@@ -1,0 +1,83 @@
+package com.oplus.gallery.photoeditor;
+
+/* loaded from: classes10.dex */
+public final class R$integer {
+    public static final int photo_editor_xpan_watermark_text_weight_400 = 2131493076;
+    public static final int photo_editor_xpan_watermark_text_weight_500 = 2131493077;
+    public static final int picture3d_ai_repair_loading_duration = 2131493079;
+    public static final int picture3d_bubble_seekbar_default_progress = 2131493080;
+    public static final int picture3d_default_progress_value_fifty = 2131493081;
+    public static final int picture3d_default_size_value = 2131493082;
+    public static final int picture3d_editor_item_id_adjust = 2131493083;
+    public static final int picture3d_editor_item_id_ai_assistant = 2131493084;
+    public static final int picture3d_editor_item_id_ai_composition = 2131493085;
+    public static final int picture3d_editor_item_id_ai_eliminate = 2131493086;
+    public static final int picture3d_editor_item_id_ai_enhance = 2131493087;
+    public static final int picture3d_editor_item_id_ai_filter = 2131493088;
+    public static final int picture3d_editor_item_id_ai_graffiti = 2131493089;
+    public static final int picture3d_editor_item_id_ai_lighting = 2131493090;
+    public static final int picture3d_editor_item_id_ai_repair = 2131493091;
+    public static final int picture3d_editor_item_id_aihd = 2131493092;
+    public static final int picture3d_editor_item_id_beauty = 2131493093;
+    public static final int picture3d_editor_item_id_best_take = 2131493094;
+    public static final int picture3d_editor_item_id_blurring = 2131493095;
+    public static final int picture3d_editor_item_id_border = 2131493096;
+    public static final int picture3d_editor_item_id_deblur = 2131493097;
+    public static final int picture3d_editor_item_id_dedeFogMongo = 2131493098;
+    public static final int picture3d_editor_item_id_dedeFogMongomeishe = 2131493099;
+    public static final int picture3d_editor_item_id_deglare = 2131493100;
+    public static final int picture3d_editor_item_id_dereflection = 2131493101;
+    public static final int picture3d_editor_item_id_doodle = 2131493102;
+    public static final int picture3d_editor_item_id_doodle_text = 2131493103;
+    public static final int picture3d_editor_item_id_eliminate_pen = 2131493104;
+    public static final int picture3d_editor_item_id_filter = 2131493105;
+    public static final int picture3d_editor_item_id_group_photo = 2131493106;
+    public static final int picture3d_editor_item_id_hasselblad_watermark = 2131493107;
+    public static final int picture3d_editor_item_id_mosaic = 2131493108;
+    public static final int picture3d_editor_item_id_olive = 2131493109;
+    public static final int picture3d_editor_item_id_photo_editor_watermark = 2131493110;
+    public static final int picture3d_editor_item_id_photo_editor_watermark_camera = 2131493111;
+    public static final int picture3d_editor_item_id_photo_editor_watermark_master = 2131493112;
+    public static final int picture3d_editor_item_id_pm_sticker = 2131493113;
+    public static final int picture3d_editor_item_id_portrait_blur = 2131493114;
+    public static final int picture3d_editor_item_id_repair = 2131493115;
+    public static final int picture3d_editor_item_id_rotate_clip = 2131493116;
+    public static final int picture3d_editor_item_id_sticker = 2131493117;
+    public static final int picture3d_editor_menu_icon_size = 2131493118;
+    public static final int picture3d_editor_menu_item_text_min_lines = 2131493119;
+    public static final int picture3d_eliminate_default_progress = 2131493120;
+    public static final int picture3d_pm_sticker_default_max_progress = 2131493121;
+    public static final int picture3d_pm_sticker_default_size_value = 2131493122;
+    public static final int picture3d_progress_transform_capsule_animation_time = 2131493123;
+    public static final int picture3d_rotate_clip_rotate_default_value = 2131493124;
+    public static final int picture3d_rotate_clip_rotate_end_value = 2131493125;
+    public static final int picture3d_rotate_clip_rotate_start_value = 2131493126;
+    public static final int picture3d_rotate_clip_tilt_default_value = 2131493127;
+    public static final int picture3d_rotate_clip_tilt_end_value = 2131493128;
+    public static final int picture3d_rotate_clip_tilt_start_value = 2131493129;
+    public static final int picture3d_rule_scroller_portrait_blur_interval_value = 2131493130;
+    public static final int picture3d_rule_scroller_portrait_blur_min_precise_value = 2131493131;
+    public static final int picture3d_rule_scroller_view_adjust_min_precise_graduation_value_four = 2131493132;
+    public static final int picture3d_rule_scroller_view_adjust_min_precise_graduation_value_two = 2131493133;
+    public static final int picture3d_rule_scroller_view_blurring_default_value = 2131493134;
+    public static final int picture3d_rule_scroller_view_blurring_end_value = 2131493135;
+    public static final int picture3d_rule_scroller_view_default_end_value = 2131493136;
+    public static final int picture3d_rule_scroller_view_default_min_precise_value = 2131493137;
+    public static final int picture3d_rule_scroller_view_default_start_value = 2131493138;
+    public static final int picture3d_rule_scroller_view_default_value = 2131493139;
+    public static final int picture3d_rule_scroller_view_default_whole_space_number = 2131493140;
+    public static final int picture3d_rule_scroller_view_min_precise_value = 2131493141;
+    public static final int picture3d_rule_scroller_view_rotate_whole_space_number = 2131493142;
+    public static final int picture3d_rule_scroller_view_start_value = 2131493143;
+    public static final int picture_ai_lighting_seekbar_column = 2131493144;
+    public static final int picture_gif_synthesis_item_id_clip = 2131493145;
+    public static final int picture_gif_synthesis_item_id_photo = 2131493146;
+    public static final int picture_gif_synthesis_item_id_play_order = 2131493147;
+    public static final int picture_gif_synthesis_item_id_ratio = 2131493148;
+    public static final int picture_gif_synthesis_item_id_speed = 2131493149;
+    public static final int picture_sticker_design_column = 2131493150;
+    public static final int picture_watermark_info_miss_tip_column = 2131493151;
+
+    private R$integer() {
+    }
+}

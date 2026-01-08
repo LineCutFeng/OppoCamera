@@ -1,0 +1,105 @@
+package com.oplus.aiunit.core.data;
+
+import kotlin.Metadata;
+
+@Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b]\bÆ\u0002\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002R\u000e\u0010\u0003\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\b\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\t\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\n\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u000b\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\f\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\r\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u000e\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u000f\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0010\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0011\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0012\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0013\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0014\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0015\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0016\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0017\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0018\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u0019\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001a\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001b\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001c\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001d\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001e\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\u001f\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010 \u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010!\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\"\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010#\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010$\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010%\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010&\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010'\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010(\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010)\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010*\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010+\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010,\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010-\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010.\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010/\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00100\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00101\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00102\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00103\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00104\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00105\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00106\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00107\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00108\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u00109\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010:\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010;\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010<\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010=\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010>\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010?\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010@\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010A\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010B\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010C\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010D\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010E\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010F\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010G\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010H\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010I\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010J\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010K\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010L\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010M\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010N\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010O\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010P\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010Q\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010R\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010S\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010T\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010U\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010V\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010W\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010X\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010Y\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010Z\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010[\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010\\\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010]\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010^\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010_\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000R\u000e\u0010`\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000¨\u0006a"}, d2 = {"Lcom/oplus/aiunit/core/data/DetectName;", "", "()V", "AIDOC_CHART_EXTRACT", "", "AIDOC_REWRITE", "AIDOC_SUMMARY", "AIDOC_TRANSLATE", "AIGC_ARTICLE_SUMMARY", "AINOTE_REWRITE", "AUDIO_ASC", "AUDIO_ASR", "COMMON_APP_RECOMMENDATION", "COMMON_BASE", "COMMON_RULE_DETECT", "COMON_PERSISTENTAUTHENTICATION", "GRAPHICAL_ABSTRACT", "NLP_ADDRESS_EXTRACT", "NLP_CALL_SUMMARY", "NLP_FILE_LABEL", "NLP_LANGUAGE_ID", "NLP_NER_AUTO_FILL", "NLP_NER_TEXT_INTENT", "NLP_SCHEDULE", "NLP_TEXT_EXTRACT", "NLP_TEXT_FILTER", "NLP_TEXT_SMOOTH", "NOTE_EXPORT_DOC", "TELECOM_CELLULAR_QOE", "TELECOM_SUBWAY", "TELECOM_WIFI_QOE", "TEST_ENGINE", "UNKNOWN", "VISION_CARD_DETECTION", "VISION_CHART_CLASSIFY", "VISION_DOC_RECTIFICATION", "VISION_FACE_ANGLE", "VISION_FACE_ATTRIBUTE", "VISION_FACE_COMPARE", "VISION_FACE_DETECTION", "VISION_FACE_EXPRESSION", "VISION_FACE_FEATURE", "VISION_FACE_LANDMARK", "VISION_FACE_OMNIDIRECTIONAL_DETECTION", "VISION_FACE_PARSE", "VISION_FACE_SCORE", "VISION_GESTURE_DETECTION", "VISION_GESTURE_LANDMARK", "VISION_HD_PORTRAIT", "VISION_HUMAN_INSTANCE_SEGMENT", "VISION_HUMAN_SEGMENT", "VISION_IMAGE_AESTHETICS", "VISION_IMAGE_AI_COMPOSITION", "VISION_IMAGE_AUTO_CORRECTION", "VISION_IMAGE_CAMERA_CROP", "VISION_IMAGE_CLASSIFY", "VISION_IMAGE_CLOUD", "VISION_IMAGE_DEBLUR", "VISION_IMAGE_DEFECT_RECOGNITION", "VISION_IMAGE_DEREFLECTION", "VISION_IMAGE_DOCUMENT_FILTER", "VISION_IMAGE_GAME_HOT_ZONE", "VISION_IMAGE_IMPLICIT_WATER_MASK", "VISION_IMAGE_INPAINTING_SUPER_RESOLUTION", "VISION_IMAGE_INTELLIGENT_REPEAT_MATTING", "VISION_IMAGE_INTERACTIVE_SEG", "VISION_IMAGE_LABEL", "VISION_IMAGE_LAYOUT_ANALYSIS", "VISION_IMAGE_LAYOUT_PRE_CLASSIFY", "VISION_IMAGE_MASK_CONTOUR", "VISION_IMAGE_MATTING", "VISION_IMAGE_NEAR_DUP", "VISION_IMAGE_PASSERBY_RECOGNITION", "VISION_IMAGE_PREDICT", "VISION_IMAGE_PROCESS", "VISION_IMAGE_QUALITY_ENHANCEMENT", "VISION_IMAGE_SCAN_CODE", "VISION_IMAGE_SIMILAR", "VISION_IMAGE_TEXT_ENHANCE", "VISION_MULTI_CODE_DETECTION", "VISION_MULTI_OBJECT_DETECTION", "VISION_OCR_AR", "VISION_OCR_DETECTION", "VISION_OCR_GAME_TIME", "VISION_OCR_LAYOUT", "VISION_OCR_RECOGNITION", "VISION_OCR_TEXT_CLASSIFY_SUPER", "VISION_OCR_TEXT_ORIENTATION", "VISION_OCR_TEXT_PRE_CLASSIFY", "VISION_OLD_PHOTO_REPAIR", "VISION_PICTURE_INPAINTING", "VISION_PICTURE_SEGMENTATION", "VISION_PICTURE_STYLE_TRANSFER", "VISION_PICTURE_SUPER_RESOLUTION", "VISION_SKY_REPLACE", "VISION_SKY_SEGMENT", "VISION_SKY_SEGMENT_256", "aiunit.sdk.toolkits_release"}, k = 1, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes6.dex */
+public final class DetectName {
+    public static final String AIDOC_CHART_EXTRACT = "ai_doc_chart_extract";
+    public static final String AIDOC_REWRITE = "ai_doc_rewrite";
+    public static final String AIDOC_SUMMARY = "ai_doc_summary";
+    public static final String AIDOC_TRANSLATE = "ai_doc_translate";
+    public static final String AIGC_ARTICLE_SUMMARY = "aigc_article_summary";
+    public static final String AINOTE_REWRITE = "ai_note_rewrite";
+    public static final String AUDIO_ASC = "audio_asc";
+    public static final String AUDIO_ASR = "audio_asr";
+    public static final String COMMON_APP_RECOMMENDATION = "app_recommendation";
+    public static final String COMMON_BASE = "common_base";
+    public static final String COMMON_RULE_DETECT = "rule_detect";
+    public static final String COMON_PERSISTENTAUTHENTICATION = "persistent_authentication";
+    public static final String GRAPHICAL_ABSTRACT = "graphical_abstract";
+    public static final DetectName INSTANCE = new DetectName();
+    public static final String NLP_ADDRESS_EXTRACT = "nlp_address_extract";
+    public static final String NLP_CALL_SUMMARY = "aigc_call_summary";
+    public static final String NLP_FILE_LABEL = "file_label";
+    public static final String NLP_LANGUAGE_ID = "language_identify";
+    public static final String NLP_NER_AUTO_FILL = "ner_auto_fill";
+    public static final String NLP_NER_TEXT_INTENT = "ner_text_intent";
+    public static final String NLP_SCHEDULE = "nlp_schedule";
+    public static final String NLP_TEXT_EXTRACT = "text_extract";
+    public static final String NLP_TEXT_FILTER = "nlp_text_filter";
+    public static final String NLP_TEXT_SMOOTH = "nlp_text_smooth";
+    public static final String NOTE_EXPORT_DOC = "note_export_doc";
+    public static final String TELECOM_CELLULAR_QOE = "telecom_cellular_qoe";
+    public static final String TELECOM_SUBWAY = "telecom_subway";
+    public static final String TELECOM_WIFI_QOE = "telecom_wifi_qoe";
+    public static final String TEST_ENGINE = "test_engine";
+    public static final String UNKNOWN = "unknown";
+    public static final String VISION_CARD_DETECTION = "card_detection";
+    public static final String VISION_CHART_CLASSIFY = "chart_classify";
+    public static final String VISION_DOC_RECTIFICATION = "doc_rectification";
+    public static final String VISION_FACE_ANGLE = "face_angle";
+    public static final String VISION_FACE_ATTRIBUTE = "face_attribute";
+    public static final String VISION_FACE_COMPARE = "face_compare";
+    public static final String VISION_FACE_DETECTION = "face_detection";
+    public static final String VISION_FACE_EXPRESSION = "face_expression";
+    public static final String VISION_FACE_FEATURE = "face_feature";
+    public static final String VISION_FACE_LANDMARK = "face_landmark";
+    public static final String VISION_FACE_OMNIDIRECTIONAL_DETECTION = "face_omnidirectional_detection";
+    public static final String VISION_FACE_PARSE = "face_parse";
+    public static final String VISION_FACE_SCORE = "face_score";
+    public static final String VISION_GESTURE_DETECTION = "gesture_detection";
+    public static final String VISION_GESTURE_LANDMARK = "gesture_landmark";
+    public static final String VISION_HD_PORTRAIT = "hd_portrait";
+    public static final String VISION_HUMAN_INSTANCE_SEGMENT = "human_instance_segment";
+    public static final String VISION_HUMAN_SEGMENT = "human_segment";
+    public static final String VISION_IMAGE_AESTHETICS = "image_aesthetics";
+    public static final String VISION_IMAGE_AI_COMPOSITION = "image_ai_composition";
+    public static final String VISION_IMAGE_AUTO_CORRECTION = "image_auto_correction";
+    public static final String VISION_IMAGE_CAMERA_CROP = "camera_crop";
+    public static final String VISION_IMAGE_CLASSIFY = "image_classify";
+    public static final String VISION_IMAGE_CLOUD = "image_cloud";
+    public static final String VISION_IMAGE_DEBLUR = "image_deblur";
+    public static final String VISION_IMAGE_DEFECT_RECOGNITION = "image_defect_recognition";
+    public static final String VISION_IMAGE_DEREFLECTION = "image_dereflection";
+    public static final String VISION_IMAGE_DOCUMENT_FILTER = "image_document_filter";
+    public static final String VISION_IMAGE_GAME_HOT_ZONE = "game_hot_zone";
+    public static final String VISION_IMAGE_IMPLICIT_WATER_MASK = "implicit_water_mask";
+    public static final String VISION_IMAGE_INPAINTING_SUPER_RESOLUTION = "image_inpainting_super_resolution";
+    public static final String VISION_IMAGE_INTELLIGENT_REPEAT_MATTING = "image_intelligent_repeat_matting";
+    public static final String VISION_IMAGE_INTERACTIVE_SEG = "image_interactive_seg";
+    public static final String VISION_IMAGE_LABEL = "image_label";
+    public static final String VISION_IMAGE_LAYOUT_ANALYSIS = "image_layout_analysis";
+    public static final String VISION_IMAGE_LAYOUT_PRE_CLASSIFY = "image_layout_pre_classify";
+    public static final String VISION_IMAGE_MASK_CONTOUR = "image_mask_contour";
+    public static final String VISION_IMAGE_MATTING = "image_matting";
+    public static final String VISION_IMAGE_NEAR_DUP = "image_near_dup";
+    public static final String VISION_IMAGE_PASSERBY_RECOGNITION = "image_passerby_recognition";
+    public static final String VISION_IMAGE_PREDICT = "image_predict";
+    public static final String VISION_IMAGE_PROCESS = "image_process";
+    public static final String VISION_IMAGE_QUALITY_ENHANCEMENT = "image_quality_enhancement";
+    public static final String VISION_IMAGE_SCAN_CODE = "image_scan_code";
+    public static final String VISION_IMAGE_SIMILAR = "image_similar";
+    public static final String VISION_IMAGE_TEXT_ENHANCE = "image_text_enhance";
+    public static final String VISION_MULTI_CODE_DETECTION = "multi_code_detection";
+    public static final String VISION_MULTI_OBJECT_DETECTION = "multi_object_detection";
+    public static final String VISION_OCR_AR = "ocr_ar";
+    public static final String VISION_OCR_DETECTION = "ocr_detection";
+    public static final String VISION_OCR_GAME_TIME = "ocr_game_time";
+    public static final String VISION_OCR_LAYOUT = "ocr_layout";
+    public static final String VISION_OCR_RECOGNITION = "ocr_recognition";
+    public static final String VISION_OCR_TEXT_CLASSIFY_SUPER = "ocr_text_classify_super";
+    public static final String VISION_OCR_TEXT_ORIENTATION = "ocr_text_orientation";
+    public static final String VISION_OCR_TEXT_PRE_CLASSIFY = "ocr_text_pre_classify";
+    public static final String VISION_OLD_PHOTO_REPAIR = "old_photo_repair";
+    public static final String VISION_PICTURE_INPAINTING = "aigc_sdinpainting";
+    public static final String VISION_PICTURE_SEGMENTATION = "aigc_segmentation";
+    public static final String VISION_PICTURE_STYLE_TRANSFER = "picture_style_transfer";
+    public static final String VISION_PICTURE_SUPER_RESOLUTION = "picture_super_resolution";
+    public static final String VISION_SKY_REPLACE = "sky_replace";
+    public static final String VISION_SKY_SEGMENT = "sky_segment";
+    public static final String VISION_SKY_SEGMENT_256 = "sky_segment_256";
+
+    private DetectName() {
+    }
+}

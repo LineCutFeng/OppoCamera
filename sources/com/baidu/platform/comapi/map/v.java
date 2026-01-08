@@ -1,0 +1,68 @@
+package com.baidu.platform.comapi.map;
+
+import android.graphics.Point;
+import android.view.MotionEvent;
+import com.baidu.mapsdkplatform.comapi.map.s;
+import com.baidu.platform.comapi.basestruct.GeoPoint;
+import com.baidu.platform.comapi.bmsdk.BmDrawItem;
+import javax.microedition.khronos.opengles.GL10;
+
+/* compiled from: SDKMapViewListener.java */
+/* loaded from: classes.dex */
+public interface v {
+    void a();
+
+    void a(MotionEvent motionEvent);
+
+    void a(s sVar);
+
+    void a(GeoPoint geoPoint);
+
+    void a(GL10 gl10, s sVar);
+
+    void a(boolean z);
+
+    void a(boolean z, int i);
+
+    boolean a(Point point, Point point2, s sVar);
+
+    boolean a(Point point, s sVar);
+
+    boolean a(MotionEvent motionEvent, float f, float f2, s sVar);
+
+    boolean a(BmDrawItem bmDrawItem);
+
+    boolean a(String str);
+
+    void b();
+
+    void b(s sVar);
+
+    void b(GeoPoint geoPoint);
+
+    void b(String str);
+
+    boolean b(Point point, Point point2, s sVar);
+
+    void c();
+
+    void c(s sVar);
+
+    void c(GeoPoint geoPoint);
+
+    boolean c(Point point, Point point2, s sVar);
+
+    void d();
+
+    void d(GeoPoint geoPoint);
+
+    boolean d(Point point, Point point2, s sVar);
+
+    void e(GeoPoint geoPoint);
+
+    void f(GeoPoint geoPoint);
+
+    void g(GeoPoint geoPoint);
+
+    void onFirstMapTileLoaded();
+}

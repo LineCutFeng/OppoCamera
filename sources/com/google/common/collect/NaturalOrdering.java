@@ -1,0 +1,64 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.common.base.Preconditions;
+import com.google.errorprone.annotations.concurrent.LazyInit;
+import java.io.Serializable;
+
+/* access modifiers changed from: package-private */
+@GwtCompatible(serializable = true)
+@ElementTypesAreNonnullByDefault
+/* loaded from: classes5.dex */
+public final class NaturalOrdering extends Ordering<Comparable<?>> implements Serializable {
+    static final NaturalOrdering INSTANCE = new NaturalOrdering();
+    private static final long serialVersionUID = 0;
+    @LazyInit
+    private transient Ordering<Comparable<?>> nullsFirst;
+    @LazyInit
+    private transient Ordering<Comparable<?>> nullsLast;
+
+    private NaturalOrdering() {
+    }
+
+    private Object readResolve() {
+        return INSTANCE;
+    }
+
+    @Override // com.google.common.collect.Ordering
+    public <S extends Comparable<?>> Ordering<S> nullsFirst() {
+        Ordering<S> ordering = (Ordering<S>) this.nullsFirst;
+        if (ordering != null) {
+            return ordering;
+        }
+        Ordering<S> nullsFirst = super.nullsFirst();
+        this.nullsFirst = nullsFirst;
+        return nullsFirst;
+    }
+
+    @Override // com.google.common.collect.Ordering
+    public <S extends Comparable<?>> Ordering<S> nullsLast() {
+        Ordering<S> ordering = (Ordering<S>) this.nullsLast;
+        if (ordering != null) {
+            return ordering;
+        }
+        Ordering<S> nullsLast = super.nullsLast();
+        this.nullsLast = nullsLast;
+        return nullsLast;
+    }
+
+    @Override // com.google.common.collect.Ordering
+    public <S extends Comparable<?>> Ordering<S> reverse() {
+        return ReverseNaturalOrdering.INSTANCE;
+    }
+
+    @Override // java.lang.Object
+    public String toString() {
+        return "Ordering.natural()";
+    }
+
+    public int compare(Comparable<?> comparable, Comparable<?> comparable2) {
+        Preconditions.checkNotNull(comparable);
+        Preconditions.checkNotNull(comparable2);
+        return comparable.compareTo(comparable2);
+    }
+}

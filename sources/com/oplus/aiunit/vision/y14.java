@@ -1,0 +1,19 @@
+package com.oplus.aiunit.vision;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: CoBoxExportWorker.kt */
+/* loaded from: classes8.dex */
+public final class y14 extends Lambda implements Function0<String> {
+    public static final y14 INSTANCE = new y14();
+
+    public y14() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final String invoke() {
+        return "[updateLivePhotoFeatureFlags] failed";
+    }
+}

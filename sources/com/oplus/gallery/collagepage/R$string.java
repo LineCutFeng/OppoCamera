@@ -1,0 +1,85 @@
+package com.oplus.gallery.collagepage;
+
+/* loaded from: classes8.dex */
+public final class R$string {
+    public static final int collage_asset_bounds_breaking_network_permission = 2132018697;
+    public static final int collage_border_settings = 2132018698;
+    public static final int collage_break_asset_bounds_fail_and_try_later = 2132018699;
+    public static final int collage_break_frame_model_download_complete = 2132018700;
+    public static final int collage_break_frame_model_download_failed = 2132018701;
+    public static final int collage_break_frame_model_downloading = 2132018702;
+    public static final int collage_break_frame_model_install_desc = 2132018703;
+    public static final int collage_break_frame_model_install_failed = 2132018704;
+    public static final int collage_break_frame_model_install_title = 2132018705;
+    public static final int collage_break_frame_model_menu_downloading = 2132018706;
+    public static final int collage_break_frame_model_update_complete = 2132018707;
+    public static final int collage_break_frame_model_update_desc = 2132018708;
+    public static final int collage_break_frame_model_update_title = 2132018709;
+    public static final int collage_break_frame_model_updating = 2132018710;
+    public static final int collage_breaking_asset_bounds = 2132018711;
+    public static final int collage_classic = 2132018712;
+    public static final int collage_details_menu_title_text = 2132018713;
+    public static final int collage_disk_broken = 2132018714;
+    public static final int collage_edge_blending = 2132018715;
+    public static final int collage_edge_confluence = 2132018716;
+    public static final int collage_exit_collage_with_empty_photo_list = 2132018717;
+    public static final int collage_export_failure_please_pause_video_application = 2132018718;
+    public static final int collage_fake_photo_tip = 2132018719;
+    public static final int collage_float_action_asset_bounds_breaking_text = 2132018720;
+    public static final int collage_float_action_popout_direction = 2132018721;
+    public static final int collage_guide_content = 2132018722;
+    public static final int collage_guide_title = 2132018723;
+    public static final int collage_import_failure_please_pause_video_application = 2132018724;
+    public static final int collage_inner_frame = 2132018725;
+    public static final int collage_joint = 2132018726;
+    public static final int collage_not_support_asset_bounds_breaking_for_join_template = 2132018728;
+    public static final int collage_not_support_asset_bounds_breaking_for_not_contains_person_or_pets = 2132018729;
+    public static final int collage_not_support_asset_bounds_breaking_for_olive_duration_over = 2132018730;
+    public static final int collage_not_support_asset_bounds_breaking_for_photo_contains_risk = 2132018731;
+    public static final int collage_not_support_asset_bounds_breaking_for_photo_frame_rate_low = 2132018732;
+    public static final int collage_not_support_asset_bounds_breaking_for_photo_ratio_over = 2132018733;
+    public static final int collage_not_support_asset_bounds_breaking_for_photo_resolution_small = 2132018734;
+    public static final int collage_not_support_asset_bounds_breaking_for_photo_size_small = 2132018735;
+    public static final int collage_not_support_asset_bounds_breaking_for_poster_template = 2132018736;
+    public static final int collage_not_support_asset_bounds_breaking_for_temp_unavailable = 2132018737;
+    public static final int collage_not_support_export_on_other_platform_when_duration_out_of_limit = 2132018739;
+    public static final int collage_not_support_export_when_duration_out_of_limit = 2132018740;
+    public static final int collage_operating_layer_mirror = 2132018746;
+    public static final int collage_operating_layer_replace_photo = 2132018747;
+    public static final int collage_operating_layer_rotate = 2132018748;
+    public static final int collage_operating_layer_sound_off = 2132018749;
+    public static final int collage_operating_layer_sound_on = 2132018750;
+    public static final int collage_operating_layer_watermark_off = 2132018751;
+    public static final int collage_operating_layer_watermark_on = 2132018752;
+    public static final int collage_outer_frame = 2132018753;
+    public static final int collage_photo_saved = 2132018754;
+    public static final int collage_playback_loop = 2132018755;
+    public static final int collage_playback_sequence = 2132018756;
+    public static final int collage_playback_single = 2132018757;
+    public static final int collage_popout_fail_and_close_video_floating_window = 2132018758;
+    public static final int collage_popout_stament = 2132018759;
+    public static final int collage_poster = 2132018760;
+    public static final int collage_preview = 2132018761;
+    public static final int collage_replace_failure = 2132018762;
+    public static final int collage_replace_failure_please_pause_video_application = 2132018763;
+    public static final int collage_rounded_corners = 2132018764;
+    public static final int collage_talkback__horizontal_joins = 2132018766;
+    public static final int collage_talkback__layout_template = 2132018767;
+    public static final int collage_talkback__ratio_16_9 = 2132018768;
+    public static final int collage_talkback__ratio_1_1 = 2132018769;
+    public static final int collage_talkback__ratio_2_3 = 2132018770;
+    public static final int collage_talkback__ratio_3_2 = 2132018771;
+    public static final int collage_talkback__ratio_3_4 = 2132018772;
+    public static final int collage_talkback__ratio_4_3 = 2132018773;
+    public static final int collage_talkback__ratio_9_16 = 2132018774;
+    public static final int collage_talkback__vertical_joins = 2132018775;
+    public static final int collage_template = 2132018776;
+    public static final int collage_toolbar_cancel_btn_text = 2132018777;
+    public static final int collage_toolbar_save_btn_text = 2132018778;
+    public static final int picture3d_editor_text_banned_use_dialog_content = 2132021954;
+    public static final int picture3d_editor_text_banned_use_dialog_title = 2132021955;
+    public static final int picture3d_editor_text_network_error = 2132022202;
+
+    private R$string() {
+    }
+}

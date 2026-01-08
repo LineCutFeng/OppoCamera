@@ -1,0 +1,21 @@
+package com.oplus.aiunit.vision;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: ReleaseCShotHelper.kt */
+/* loaded from: classes8.dex */
+public final class ih7 extends Lambda implements Function0<String> {
+    final /* synthetic */ long $requiredSpace;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public ih7(long j) {
+        super(0);
+        this.$requiredSpace = j;
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final String invoke() {
+        return "[checkEnoughStorageSpace] requiredSpace: " + this.$requiredSpace;
+    }
+}

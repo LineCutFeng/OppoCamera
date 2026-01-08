@@ -1,0 +1,33 @@
+package com.oplus.aiunit.vision;
+
+import com.oplus.gallery.foundation.tracing.track.SingleTrack;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: StickerTrackHelper.kt */
+/* loaded from: classes10.dex */
+public final class gbl extends Lambda implements Function1<SingleTrack, Unit> {
+    final /* synthetic */ String $data;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public gbl(String str) {
+        super(1);
+        this.$data = str;
+    }
+
+    /* Return type fixed from 'java.lang.Object' to match base method */
+    /* JADX DEBUG: Method arguments types fixed to match base method, original types: [java.lang.Object] */
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(SingleTrack singleTrack) {
+        invoke(singleTrack);
+        return Unit.INSTANCE;
+    }
+
+    public final void invoke(SingleTrack singleTrack) {
+        Intrinsics.checkNotNullParameter(singleTrack, "it");
+        singleTrack.putProperty("sticker_info", this.$data);
+        singleTrack.save();
+    }
+}

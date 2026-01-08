@@ -1,0 +1,28 @@
+package co.polarr.tagging;
+
+/* loaded from: classes.dex */
+public final class R$string {
+    public static final int abc_action_bar_home_description = 2132017160;
+    public static final int abc_action_bar_up_description = 2132017161;
+    public static final int abc_action_menu_overflow_description = 2132017162;
+    public static final int abc_action_mode_done = 2132017163;
+    public static final int abc_activity_chooser_view_see_all = 2132017164;
+    public static final int abc_activitychooserview_choose_application = 2132017165;
+    public static final int abc_capital_off = 2132017166;
+    public static final int abc_capital_on = 2132017167;
+    public static final int abc_search_hint = 2132017178;
+    public static final int abc_searchview_description_clear = 2132017179;
+    public static final int abc_searchview_description_query = 2132017180;
+    public static final int abc_searchview_description_search = 2132017181;
+    public static final int abc_searchview_description_submit = 2132017182;
+    public static final int abc_searchview_description_voice = 2132017183;
+    public static final int abc_shareactionprovider_share_with = 2132017184;
+    public static final int abc_shareactionprovider_share_with_application = 2132017185;
+    public static final int abc_toolbar_collapse_description = 2132017186;
+    public static final int app_name = 2132017319;
+    public static final int search_menu_title = 2132023004;
+    public static final int status_bar_notification_info_overflow = 2132023779;
+
+    private R$string() {
+    }
+}

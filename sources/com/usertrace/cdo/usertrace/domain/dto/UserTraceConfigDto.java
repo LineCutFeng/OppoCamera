@@ -1,0 +1,105 @@
+package com.usertrace.cdo.usertrace.domain.dto;
+
+import com.oplus.aiunit.vision.vdo;
+import io.protostuff.Tag;
+
+/* loaded from: classes4.dex */
+public class UserTraceConfigDto {
+    @Tag(3)
+    private long beginTime;
+    @Tag(4)
+    private long endTime;
+    @Tag(5)
+    private int force;
+    @Tag(2)
+    private String imei;
+    @Tag(7)
+    private String openId;
+    @Tag(8)
+    private String registrationId;
+    @Tag(1)
+    private long traceId;
+    @Tag(6)
+    private String tracePkg;
+
+    public long getBeginTime() {
+        return this.beginTime;
+    }
+
+    public long getEndTime() {
+        return this.endTime;
+    }
+
+    public int getForce() {
+        return this.force;
+    }
+
+    public String getImei() {
+        return this.imei;
+    }
+
+    public String getOpenId() {
+        return this.openId;
+    }
+
+    public String getRegistrationId() {
+        return this.registrationId;
+    }
+
+    public long getTraceId() {
+        return this.traceId;
+    }
+
+    public String getTracePkg() {
+        return this.tracePkg;
+    }
+
+    public void setBeginTime(long j) {
+        this.beginTime = j;
+    }
+
+    public void setEndTime(long j) {
+        this.endTime = j;
+    }
+
+    public void setForce(int i) {
+        this.force = i;
+    }
+
+    public void setImei(String str) {
+        this.imei = str;
+    }
+
+    public void setOpenId(String str) {
+        this.openId = str;
+    }
+
+    public void setRegistrationId(String str) {
+        this.registrationId = str;
+    }
+
+    public void setTraceId(long j) {
+        this.traceId = j;
+    }
+
+    public void setTracePkg(String str) {
+        this.tracePkg = str;
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("UserTraceConfigDto{traceId=");
+        sb.append(this.traceId);
+        sb.append(", imei='");
+        sb.append(this.imei);
+        sb.append("', beginTime=");
+        sb.append(this.beginTime);
+        sb.append(", endTime=");
+        sb.append(this.endTime);
+        sb.append(", force=");
+        sb.append(this.force);
+        sb.append(", tracePkg='");
+        sb.append(this.tracePkg);
+        sb.append("', openId='");
+        return vdo.a(sb, this.openId, "'}");
+    }
+}

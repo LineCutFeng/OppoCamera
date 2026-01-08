@@ -1,0 +1,21 @@
+package com.coui.appcompat.searchview;
+
+import android.animation.ValueAnimator;
+import com.coui.appcompat.searchview.COUISearchBar;
+
+/* compiled from: R8$$SyntheticClass */
+/* loaded from: classes5.dex */
+public final /* synthetic */ class f implements ValueAnimator.AnimatorUpdateListener {
+
+    /* renamed from: a  reason: collision with root package name */
+    public final /* synthetic */ COUISearchBar.AnimatorHelper f1326a;
+
+    public /* synthetic */ f(COUISearchBar.AnimatorHelper animatorHelper) {
+        this.f1326a = animatorHelper;
+    }
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        this.f1326a.lambda$initButtonExitAnimator$9(valueAnimator);
+    }
+}

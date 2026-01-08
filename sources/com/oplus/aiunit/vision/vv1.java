@@ -1,0 +1,19 @@
+package com.oplus.aiunit.vision;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: BaseShortcutRVSection.kt */
+/* loaded from: classes8.dex */
+public final class vv1 extends Lambda implements Function0<String> {
+    public static final vv1 INSTANCE = new vv1();
+
+    public vv1() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final String invoke() {
+        return "initViewModel";
+    }
+}

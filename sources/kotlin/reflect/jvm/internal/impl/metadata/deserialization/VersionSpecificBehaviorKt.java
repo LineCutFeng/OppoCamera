@@ -1,0 +1,20 @@
+package kotlin.reflect.jvm.internal.impl.metadata.deserialization;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: versionSpecificBehavior.kt */
+/* loaded from: classes12.dex */
+public final class VersionSpecificBehaviorKt {
+    public static final boolean isKotlin1Dot4OrLater(BinaryVersion binaryVersion) {
+        Intrinsics.checkNotNullParameter(binaryVersion, "version");
+        if ((binaryVersion.getMajor() != 1 || binaryVersion.getMinor() < 4) && binaryVersion.getMajor() <= 1) {
+            return false;
+        }
+        return true;
+    }
+
+    public static final boolean isVersionRequirementTableWrittenCorrectly(BinaryVersion binaryVersion) {
+        Intrinsics.checkNotNullParameter(binaryVersion, "version");
+        return isKotlin1Dot4OrLater(binaryVersion);
+    }
+}

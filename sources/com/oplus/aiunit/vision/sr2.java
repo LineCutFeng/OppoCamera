@@ -1,0 +1,28 @@
+package com.oplus.aiunit.vision;
+
+import com.oplus.gallery.cshot_page.viewmodel.CShotViewModel;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: CShotViewModel.kt */
+/* loaded from: classes8.dex */
+public final class sr2 extends Lambda implements Function1<Integer, qlc> {
+    final /* synthetic */ CShotViewModel this$0;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public sr2(CShotViewModel cShotViewModel) {
+        super(1);
+        this.this$0 = cShotViewModel;
+    }
+
+    public final qlc invoke(int i) {
+        return (qlc) this.this$0.B.b(i);
+    }
+
+    /* Return type fixed from 'java.lang.Object' to match base method */
+    /* JADX DEBUG: Method arguments types fixed to match base method, original types: [java.lang.Object] */
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ qlc invoke(Integer num) {
+        return invoke(num.intValue());
+    }
+}

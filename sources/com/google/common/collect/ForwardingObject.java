@@ -1,0 +1,15 @@
+package com.google.common.collect;
+
+import com.google.common.annotations.GwtCompatible;
+
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+/* loaded from: classes5.dex */
+public abstract class ForwardingObject {
+    public abstract Object delegate();
+
+    @Override // java.lang.Object
+    public String toString() {
+        return delegate().toString();
+    }
+}

@@ -1,0 +1,89 @@
+package com.oplus.aiunit.vision;
+
+import android.os.SystemClock;
+import com.oplus.gallery.framework.editingability.codec.CodecType;
+import com.oplus.tbluniformeditor.plugins.pool.meta.profile.PluginConfig;
+import java.io.IOException;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: EncoderAllocator.kt */
+/* loaded from: classes9.dex */
+public final class m77<T> extends wm1<T> {
+    public final aq0 b;
+    public final Function2<CodecType, r64, T> c;
+    public final Function2<T, Boolean, Unit> d;
+    public final String e = "Codec#EncoderAllocator";
+
+    /* JADX DEBUG: Multi-variable search result rejected for r3v0, resolved type: kotlin.jvm.functions.Function2<? super com.oplus.gallery.framework.editingability.codec.CodecType, ? super com.oplus.aiunit.vision.r64, ? extends T> */
+    /* JADX DEBUG: Multi-variable search result rejected for r4v0, resolved type: kotlin.jvm.functions.Function2<? super T, ? super java.lang.Boolean, kotlin.Unit> */
+    /* JADX WARN: Multi-variable type inference failed */
+    public m77(aq0 aq0, Function2<? super CodecType, ? super r64, ? extends T> function2, Function2<? super T, ? super Boolean, Unit> function22) {
+        Intrinsics.checkNotNullParameter(aq0, "allocatingStrategy");
+        Intrinsics.checkNotNullParameter(function2, PluginConfig.XML_ATTR_CREATOR);
+        Intrinsics.checkNotNullParameter(function22, "recycler");
+        this.b = aq0;
+        this.c = function2;
+        this.d = function22;
+    }
+
+    @Override // com.oplus.aiunit.vision.g3a
+    public final void a(T t) {
+        this.d.invoke(t, Boolean.FALSE);
+        c();
+    }
+
+    @Override // com.oplus.aiunit.vision.g3a
+    public final T b(r64 r64) {
+        String str;
+        aq0 aq0;
+        boolean z;
+        Intrinsics.checkNotNullParameter(r64, "codecInfo");
+        long elapsedRealtime = SystemClock.elapsedRealtime();
+        while (true) {
+            int i = ((SystemClock.elapsedRealtime() - elapsedRealtime) > 3000 ? 1 : ((SystemClock.elapsedRealtime() - elapsedRealtime) == 3000 ? 0 : -1));
+            str = r64.b;
+            aq0 = this.b;
+            if (i >= 0 || !aq0.c(str)) {
+                break;
+            }
+            d();
+        }
+        if (!aq0.c(str)) {
+            boolean z2 = false;
+            if (r64.f9294a) {
+                CodecType codecType = CodecType.HARDWARE;
+                Intrinsics.checkNotNullParameter(str, "mimeType");
+                Intrinsics.checkNotNullParameter(codecType, "type");
+                if (codecType != CodecType.SOFTWARE && (!t0d.j(str) ? ((b74) aq0.d.getValue()).f2235a >= ((b74) aq0.g.getValue()).f2235a : aq0.a().f2235a >= ((b74) aq0.f.getValue()).f2235a)) {
+                    z = false;
+                } else {
+                    z = true;
+                }
+                if (z) {
+                    z2 = true;
+                }
+            }
+            Function2<CodecType, r64, T> function2 = this.c;
+            if (z2) {
+                aq0.a().f2235a++;
+                return function2.invoke(CodecType.HARDWARE, r64);
+            }
+            ((b74) aq0.c.getValue()).f2235a++;
+            return function2.invoke(CodecType.SOFTWARE, r64);
+        }
+        throw new IOException("Allocate failed by encoder use up!");
+    }
+
+    @Override // com.oplus.aiunit.vision.wm1
+    public final String e() {
+        return this.e;
+    }
+
+    @Override // com.oplus.aiunit.vision.g3a
+    public final void release(T t) {
+        this.d.invoke(t, Boolean.TRUE);
+        c();
+    }
+}

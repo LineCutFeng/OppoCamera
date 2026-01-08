@@ -1,0 +1,30 @@
+package com.baidu.mapauto.auth.org.spongycastle.asn1;
+
+import java.io.IOException;
+import java.io.OutputStream;
+
+/* loaded from: classes.dex */
+public final class x0 extends p {
+    public x0(OutputStream outputStream) {
+        super(outputStream);
+    }
+
+    @Override // com.baidu.mapauto.auth.org.spongycastle.asn1.p
+    public final x0 a() {
+        return this;
+    }
+
+    @Override // com.baidu.mapauto.auth.org.spongycastle.asn1.p
+    public final void a(d dVar) {
+        if (dVar != null) {
+            dVar.c().g().a(this);
+            return;
+        }
+        throw new IOException("null object detected");
+    }
+
+    @Override // com.baidu.mapauto.auth.org.spongycastle.asn1.p
+    public final p b() {
+        return this;
+    }
+}

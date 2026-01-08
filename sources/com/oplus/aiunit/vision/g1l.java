@@ -1,0 +1,38 @@
+package com.oplus.aiunit.vision;
+
+import android.content.Context;
+import androidx.lifecycle.LifecycleCoroutineScope;
+import com.oplus.gallery.business_lib.timeline.draw.c;
+import com.oplus.gallery.business_lib.timeline.draw.d;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+
+/* compiled from: SortNumberSlotPresentation.kt */
+@SourceDebugExtension({"SMAP\nSortNumberSlotPresentation.kt\nKotlin\n*S Kotlin\n*F\n+ 1 SortNumberSlotPresentation.kt\ncom/oplus/gallery/business_lib/timeline/presentation/SortNumberSlotPresentation\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,34:1\n1#2:35\n*E\n"})
+/* loaded from: classes8.dex */
+public final class g1l extends fxk {
+    public final String T;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public g1l(glb glb, LifecycleCoroutineScope lifecycleCoroutineScope) {
+        super(glb, lifecycleCoroutineScope);
+        Intrinsics.checkNotNullParameter(glb, "layoutConfig");
+        Intrinsics.checkNotNullParameter(lifecycleCoroutineScope, "coroutineScope");
+        this.T = "TIMELINE.SortNumberSlotPresentation#" + glb.f4628a;
+    }
+
+    @Override // com.oplus.aiunit.vision.fxk
+    /* renamed from: d0 */
+    public final c Y() {
+        Context context = o().getContext();
+        Intrinsics.checkNotNullExpressionValue(context, "getContext(...)");
+        d dVar = new d(context);
+        this.d.add(dVar);
+        return dVar;
+    }
+
+    @Override // com.oplus.aiunit.vision.fxk, com.oplus.aiunit.vision.jt1
+    public final String m() {
+        return this.T;
+    }
+}

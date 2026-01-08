@@ -1,0 +1,82 @@
+package com.support.preference;
+
+/* loaded from: classes4.dex */
+public final class R$id {
+    public static final int INPUT_METHOD_FROM_FOCUSABLE = 2131427341;
+    public static final int INPUT_METHOD_NEEDED = 2131427342;
+    public static final int INPUT_METHOD_NOT_NEEDED = 2131427343;
+    public static final int abl = 2131427358;
+    public static final int allSelected = 2131427682;
+    public static final int appbar_layout = 2131427727;
+    public static final int assignment = 2131427732;
+    public static final int assignment_icon = 2131427733;
+    public static final int assignment_red_dot = 2131427734;
+    public static final int catagory_loading = 2131427999;
+    public static final int check_box_layout = 2131428020;
+    public static final int checkedtextview = 2131428028;
+    public static final int circle = 2131428041;
+    public static final int click = 2131428052;
+    public static final int coui_anim = 2131428138;
+    public static final int coui_btn = 2131428140;
+    public static final int coui_head_mark = 2131428154;
+    public static final int coui_image = 2131428157;
+    public static final int coui_load_progress = 2131428158;
+    public static final int coui_preference = 2131428164;
+    public static final int coui_preference_listview = 2131428165;
+    public static final int coui_preference_widget_jump = 2131428166;
+    public static final int coui_statusText1 = 2131428170;
+    public static final int coui_statusText_select = 2131428171;
+    public static final int coui_tail_mark = 2131428172;
+    public static final int coui_text = 2131428173;
+    public static final int customLinearLayoutForList = 2131428210;
+    public static final int divider_line = 2131428315;
+    public static final int edittext_container = 2131428452;
+    public static final int head = 2131428671;
+    public static final int hignEnd = 2131428678;
+    public static final int icon_in_composition = 2131428697;
+    public static final int icon_with_title = 2131428703;
+    public static final int img_layout = 2131428742;
+    public static final int img_red_dot = 2131428743;
+    public static final int item_divider = 2131428782;
+    public static final int jump_icon_red_dot = 2131428872;
+    public static final int large = 2131428876;
+    public static final int lowEnd = 2131428999;
+    public static final int main_layout = 2131429020;
+    public static final int medium = 2131429085;
+    public static final int messageLayout = 2131429106;
+    public static final int midEnd = 2131429107;
+    public static final int noLimit = 2131429200;
+    public static final int noPoint = 2131429202;
+    public static final int nomal = 2131429205;
+    public static final int none = 2131429206;
+    public static final int oneLine = 2131429256;
+    public static final int partSelected = 2131429348;
+    public static final int pointWithNum = 2131429646;
+    public static final int ponitOnly = 2131429647;
+    public static final int preference_bottom = 2131429668;
+    public static final int radio_layout = 2131429711;
+    public static final int radio_off = 2131429712;
+    public static final int radio_on = 2131429713;
+    public static final int recommended_recycler_view = 2131429733;
+    public static final int recycler_view = 2131429740;
+    public static final int reddot_with_title = 2131429742;
+    public static final int round = 2131429821;
+    public static final int singleIcon = 2131429976;
+    public static final int small = 2131429990;
+    public static final int stepper = 2131430068;
+    public static final int switchWidget = 2131430176;
+    public static final int switch_layout = 2131430178;
+    public static final int tail = 2131430204;
+    public static final int text_button = 2131430220;
+    public static final int text_in_composition = 2131430224;
+    public static final int text_in_loading = 2131430225;
+    public static final int toolbar = 2131430295;
+    public static final int twoLine = 2131430525;
+    public static final int txt_content = 2131430526;
+    public static final int ultraLowEnd = 2131430538;
+    public static final int unSelected = 2131430540;
+    public static final int unclick = 2131430543;
+
+    private R$id() {
+    }
+}

@@ -1,0 +1,28 @@
+package com.oplus.aiunit.vision;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: GroupPhotoCache.kt */
+/* loaded from: classes9.dex */
+public final class db9 extends Lambda implements Function0<String> {
+    final /* synthetic */ bv2 $it;
+    final /* synthetic */ long $startTime;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public db9(bv2 bv2, long j) {
+        super(0);
+        this.$it = bv2;
+        this.$startTime = j;
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final String invoke() {
+        StringBuilder sb = new StringBuilder("<getFaceDataFromCache> getData result=");
+        sb.append(this.$it);
+        sb.append(", costTime=");
+        long j = this.$startTime;
+        kg8 kg8 = kg8.f6299a;
+        return i3c.a(j, sb, "ms");
+    }
+}

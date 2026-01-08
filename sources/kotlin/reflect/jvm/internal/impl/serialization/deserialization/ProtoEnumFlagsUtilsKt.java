@@ -1,0 +1,148 @@
+package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
+
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor;
+import kotlin.reflect.jvm.internal.impl.descriptors.DescriptorVisibilities;
+import kotlin.reflect.jvm.internal.impl.descriptors.DescriptorVisibility;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf;
+
+/* compiled from: ProtoEnumFlagsUtils.kt */
+/* loaded from: classes12.dex */
+public final class ProtoEnumFlagsUtilsKt {
+
+    /* compiled from: ProtoEnumFlagsUtils.kt */
+    /* loaded from: classes12.dex */
+    public /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+        public static final /* synthetic */ int[] $EnumSwitchMapping$1;
+        public static final /* synthetic */ int[] $EnumSwitchMapping$2;
+
+        static {
+            int[] iArr = new int[ProtoBuf.MemberKind.values().length];
+            try {
+                iArr[ProtoBuf.MemberKind.DECLARATION.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[ProtoBuf.MemberKind.FAKE_OVERRIDE.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[ProtoBuf.MemberKind.DELEGATION.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            try {
+                iArr[ProtoBuf.MemberKind.SYNTHESIZED.ordinal()] = 4;
+            } catch (NoSuchFieldError unused4) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+            int[] iArr2 = new int[CallableMemberDescriptor.Kind.values().length];
+            try {
+                iArr2[CallableMemberDescriptor.Kind.DECLARATION.ordinal()] = 1;
+            } catch (NoSuchFieldError unused5) {
+            }
+            try {
+                iArr2[CallableMemberDescriptor.Kind.FAKE_OVERRIDE.ordinal()] = 2;
+            } catch (NoSuchFieldError unused6) {
+            }
+            try {
+                iArr2[CallableMemberDescriptor.Kind.DELEGATION.ordinal()] = 3;
+            } catch (NoSuchFieldError unused7) {
+            }
+            try {
+                iArr2[CallableMemberDescriptor.Kind.SYNTHESIZED.ordinal()] = 4;
+            } catch (NoSuchFieldError unused8) {
+            }
+            $EnumSwitchMapping$1 = iArr2;
+            int[] iArr3 = new int[ProtoBuf.Visibility.values().length];
+            try {
+                iArr3[ProtoBuf.Visibility.INTERNAL.ordinal()] = 1;
+            } catch (NoSuchFieldError unused9) {
+            }
+            try {
+                iArr3[ProtoBuf.Visibility.PRIVATE.ordinal()] = 2;
+            } catch (NoSuchFieldError unused10) {
+            }
+            try {
+                iArr3[ProtoBuf.Visibility.PRIVATE_TO_THIS.ordinal()] = 3;
+            } catch (NoSuchFieldError unused11) {
+            }
+            try {
+                iArr3[ProtoBuf.Visibility.PROTECTED.ordinal()] = 4;
+            } catch (NoSuchFieldError unused12) {
+            }
+            try {
+                iArr3[ProtoBuf.Visibility.PUBLIC.ordinal()] = 5;
+            } catch (NoSuchFieldError unused13) {
+            }
+            try {
+                iArr3[ProtoBuf.Visibility.LOCAL.ordinal()] = 6;
+            } catch (NoSuchFieldError unused14) {
+            }
+            $EnumSwitchMapping$2 = iArr3;
+        }
+    }
+
+    public static final DescriptorVisibility descriptorVisibility(ProtoEnumFlags protoEnumFlags, ProtoBuf.Visibility visibility) {
+        int i;
+        Intrinsics.checkNotNullParameter(protoEnumFlags, "<this>");
+        if (visibility == null) {
+            i = -1;
+        } else {
+            i = WhenMappings.$EnumSwitchMapping$2[visibility.ordinal()];
+        }
+        switch (i) {
+            case 1:
+                DescriptorVisibility descriptorVisibility = DescriptorVisibilities.INTERNAL;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility, "INTERNAL");
+                return descriptorVisibility;
+            case 2:
+                DescriptorVisibility descriptorVisibility2 = DescriptorVisibilities.PRIVATE;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility2, "PRIVATE");
+                return descriptorVisibility2;
+            case 3:
+                DescriptorVisibility descriptorVisibility3 = DescriptorVisibilities.PRIVATE_TO_THIS;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility3, "PRIVATE_TO_THIS");
+                return descriptorVisibility3;
+            case 4:
+                DescriptorVisibility descriptorVisibility4 = DescriptorVisibilities.PROTECTED;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility4, "PROTECTED");
+                return descriptorVisibility4;
+            case 5:
+                DescriptorVisibility descriptorVisibility5 = DescriptorVisibilities.PUBLIC;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility5, "PUBLIC");
+                return descriptorVisibility5;
+            case 6:
+                DescriptorVisibility descriptorVisibility6 = DescriptorVisibilities.LOCAL;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility6, "LOCAL");
+                return descriptorVisibility6;
+            default:
+                DescriptorVisibility descriptorVisibility7 = DescriptorVisibilities.PRIVATE;
+                Intrinsics.checkNotNullExpressionValue(descriptorVisibility7, "PRIVATE");
+                return descriptorVisibility7;
+        }
+    }
+
+    public static final CallableMemberDescriptor.Kind memberKind(ProtoEnumFlags protoEnumFlags, ProtoBuf.MemberKind memberKind) {
+        int i;
+        Intrinsics.checkNotNullParameter(protoEnumFlags, "<this>");
+        if (memberKind == null) {
+            i = -1;
+        } else {
+            i = WhenMappings.$EnumSwitchMapping$0[memberKind.ordinal()];
+        }
+        if (i == 1) {
+            return CallableMemberDescriptor.Kind.DECLARATION;
+        }
+        if (i == 2) {
+            return CallableMemberDescriptor.Kind.FAKE_OVERRIDE;
+        }
+        if (i == 3) {
+            return CallableMemberDescriptor.Kind.DELEGATION;
+        }
+        if (i != 4) {
+            return CallableMemberDescriptor.Kind.DECLARATION;
+        }
+        return CallableMemberDescriptor.Kind.SYNTHESIZED;
+    }
+}

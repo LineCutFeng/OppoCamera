@@ -1,0 +1,87 @@
+package com.oplus.gallery.searchpage;
+
+/* loaded from: classes10.dex */
+public final class R$id {
+    public static final int ai_ask_container = 2131427573;
+    public static final int all_album_fragment = 2131427685;
+    public static final int animated_cancel_button = 2131427702;
+    public static final int animated_search_icon = 2131427703;
+    public static final int animated_search_view = 2131427704;
+    public static final int base_fragment_container = 2131427770;
+    public static final int button_recommend_item = 2131427890;
+    public static final int clear_image = 2131428049;
+    public static final int divider_line = 2131428315;
+    public static final int empty_page_view = 2131428466;
+    public static final int fragment_search_recommend = 2131428596;
+    public static final int fragment_search_results = 2131428597;
+    public static final int grid_item = 2131428637;
+    public static final int grid_item_img = 2131428638;
+    public static final int grid_item_title = 2131428639;
+    public static final int grid_recycler_view = 2131428640;
+    public static final int group_expand_name = 2131428645;
+    public static final int group_name = 2131428648;
+    public static final int group_title = 2131428654;
+    public static final int guideline = 2131428667;
+    public static final int image_avatar = 2131428722;
+    public static final int image_avatar1 = 2131428723;
+    public static final int image_avatar2 = 2131428724;
+    public static final int image_avatar3 = 2131428725;
+    public static final int img_arrow = 2131428739;
+    public static final int item_divider = 2131428782;
+    public static final int item_divider1 = 2131428783;
+    public static final int item_divider2 = 2131428784;
+    public static final int item_divider3 = 2131428785;
+    public static final int layout_grid_content = 2131428898;
+    public static final int layout_grid_content_text_child_view = 2131428899;
+    public static final int layout_guide_content = 2131428900;
+    public static final int layout_search_guide = 2131428907;
+    public static final int list_view_search_results = 2131428933;
+    public static final int location_list = 2131428989;
+    public static final int location_suggestion_container = 2131428990;
+    public static final int picture_number = 2131429625;
+    public static final int recommend_outer_recycler_view = 2131429732;
+    public static final int recommended_recycler_view = 2131429733;
+    public static final int recyclerView_search_results = 2131429739;
+    public static final int result_content = 2131429758;
+    public static final int result_content1 = 2131429759;
+    public static final int result_content2 = 2131429760;
+    public static final int result_content3 = 2131429761;
+    public static final int result_count = 2131429762;
+    public static final int result_count1 = 2131429763;
+    public static final int result_count2 = 2131429764;
+    public static final int result_count3 = 2131429765;
+    public static final int result_name = 2131429767;
+    public static final int result_name1 = 2131429768;
+    public static final int result_name2 = 2131429769;
+    public static final int result_name3 = 2131429770;
+    public static final int rl_search_top_bar = 2131429807;
+    public static final int rl_search_view_animate = 2131429808;
+    public static final int rl_title = 2131429812;
+    public static final int search_all_view = 2131429877;
+    public static final int search_background_layout = 2131429879;
+    public static final int search_bar = 2131429881;
+    public static final int search_close_btn = 2131429883;
+    public static final int search_container = 2131429884;
+    public static final int search_content_view = 2131429885;
+    public static final int search_edit_frame = 2131429886;
+    public static final int search_go_btn = 2131429887;
+    public static final int search_grid_item_img = 2131429888;
+    public static final int search_header = 2131429889;
+    public static final int search_plate = 2131429892;
+    public static final int search_src_text = 2131429893;
+    public static final int search_voice_btn = 2131429895;
+    public static final int search_word_layout = 2131429896;
+    public static final int status_icon = 2131430065;
+    public static final int submit_area = 2131430161;
+    public static final int text_arrow = 2131430215;
+    public static final int text_arrow1 = 2131430216;
+    public static final int text_arrow2 = 2131430217;
+    public static final int text_arrow3 = 2131430218;
+    public static final int title_container = 2131430282;
+    public static final int toolbar = 2131430295;
+    public static final int tv_input_animate = 2131430418;
+    public static final int view_all_text = 2131430692;
+
+    private R$id() {
+    }
+}

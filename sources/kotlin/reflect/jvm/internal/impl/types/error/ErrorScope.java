@@ -1,0 +1,96 @@
+package kotlin.reflect.jvm.internal.impl.types.error;
+
+import com.oplus.aiunit.vision.gg8;
+import com.oplus.aiunit.vision.q15;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Set;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.SetsKt;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.jvm.internal.impl.descriptors.ClassifierDescriptor;
+import kotlin.reflect.jvm.internal.impl.descriptors.DeclarationDescriptor;
+import kotlin.reflect.jvm.internal.impl.descriptors.PropertyDescriptor;
+import kotlin.reflect.jvm.internal.impl.descriptors.SimpleFunctionDescriptor;
+import kotlin.reflect.jvm.internal.impl.incremental.components.LookupLocation;
+import kotlin.reflect.jvm.internal.impl.name.Name;
+import kotlin.reflect.jvm.internal.impl.resolve.scopes.DescriptorKindFilter;
+import kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope;
+
+/* compiled from: ErrorScope.kt */
+/* loaded from: classes2.dex */
+public class ErrorScope implements MemberScope {
+    private final String debugMessage;
+    private final ErrorScopeKind kind;
+
+    public ErrorScope(ErrorScopeKind errorScopeKind, String... strArr) {
+        Intrinsics.checkNotNullParameter(errorScopeKind, "kind");
+        Intrinsics.checkNotNullParameter(strArr, "formatParams");
+        this.kind = errorScopeKind;
+        String debugMessage = errorScopeKind.getDebugMessage();
+        Object[] copyOf = Arrays.copyOf(strArr, strArr.length);
+        this.debugMessage = gg8.b(copyOf, copyOf.length, debugMessage, "format(...)");
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope
+    public Set<Name> getClassifierNames() {
+        return SetsKt.emptySet();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.ResolutionScope
+    public ClassifierDescriptor getContributedClassifier(Name name, LookupLocation lookupLocation) {
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(lookupLocation, "location");
+        String format = String.format(ErrorEntity.ERROR_CLASS.getDebugText(), Arrays.copyOf(new Object[]{name}, 1));
+        Intrinsics.checkNotNullExpressionValue(format, "format(...)");
+        Name special = Name.special(format);
+        Intrinsics.checkNotNullExpressionValue(special, "special(...)");
+        return new ErrorClassDescriptor(special);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.ResolutionScope
+    public Collection<DeclarationDescriptor> getContributedDescriptors(DescriptorKindFilter descriptorKindFilter, Function1<? super Name, Boolean> function1) {
+        Intrinsics.checkNotNullParameter(descriptorKindFilter, "kindFilter");
+        Intrinsics.checkNotNullParameter(function1, "nameFilter");
+        return CollectionsKt.emptyList();
+    }
+
+    public final String getDebugMessage() {
+        return this.debugMessage;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope
+    public Set<Name> getFunctionNames() {
+        return SetsKt.emptySet();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope
+    public Set<Name> getVariableNames() {
+        return SetsKt.emptySet();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.ResolutionScope
+    public void recordLookup(Name name, LookupLocation lookupLocation) {
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(lookupLocation, "location");
+    }
+
+    public String toString() {
+        return q15.a(new StringBuilder("ErrorScope{"), this.debugMessage, '}');
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope, kotlin.reflect.jvm.internal.impl.resolve.scopes.ResolutionScope
+    public Set<SimpleFunctionDescriptor> getContributedFunctions(Name name, LookupLocation lookupLocation) {
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(lookupLocation, "location");
+        return SetsKt.setOf(new ErrorFunctionDescriptor(ErrorUtils.INSTANCE.getErrorClass()));
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.resolve.scopes.MemberScope
+    public Set<PropertyDescriptor> getContributedVariables(Name name, LookupLocation lookupLocation) {
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(lookupLocation, "location");
+        return ErrorUtils.INSTANCE.getErrorPropertyGroup();
+    }
+}

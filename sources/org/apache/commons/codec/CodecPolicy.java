@@ -1,0 +1,7 @@
+package org.apache.commons.codec;
+
+/* loaded from: classes3.dex */
+public enum CodecPolicy {
+    STRICT,
+    LENIENT
+}

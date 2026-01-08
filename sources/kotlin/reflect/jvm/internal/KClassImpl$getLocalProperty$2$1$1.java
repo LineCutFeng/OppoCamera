@@ -1,0 +1,43 @@
+package kotlin.reflect.jvm.internal;
+
+import kotlin.Metadata;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.FunctionReference;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Reflection;
+import kotlin.reflect.KDeclarationContainer;
+import kotlin.reflect.jvm.internal.impl.descriptors.PropertyDescriptor;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.MemberDeserializer;
+
+/* compiled from: KClassImpl.kt */
+@Metadata(k = 3, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes12.dex */
+public /* synthetic */ class KClassImpl$getLocalProperty$2$1$1 extends FunctionReference implements Function2<MemberDeserializer, ProtoBuf.Property, PropertyDescriptor> {
+    public static final KClassImpl$getLocalProperty$2$1$1 INSTANCE = new KClassImpl$getLocalProperty$2$1$1();
+
+    public KClassImpl$getLocalProperty$2$1$1() {
+        super(2);
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference, kotlin.reflect.KCallable
+    public final String getName() {
+        return "loadProperty";
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference
+    public final KDeclarationContainer getOwner() {
+        return Reflection.getOrCreateKotlinClass(MemberDeserializer.class);
+    }
+
+    @Override // kotlin.jvm.internal.CallableReference
+    public final String getSignature() {
+        return "loadProperty(Lorg/jetbrains/kotlin/metadata/ProtoBuf$Property;)Lorg/jetbrains/kotlin/descriptors/PropertyDescriptor;";
+    }
+
+    public final PropertyDescriptor invoke(MemberDeserializer memberDeserializer, ProtoBuf.Property property) {
+        Intrinsics.checkNotNullParameter(memberDeserializer, "p0");
+        Intrinsics.checkNotNullParameter(property, "p1");
+        return memberDeserializer.loadProperty(property);
+    }
+}

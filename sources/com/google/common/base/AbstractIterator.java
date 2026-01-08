@@ -1,0 +1,77 @@
+package com.google.common.base;
+
+import com.google.common.annotations.GwtCompatible;
+import com.google.errorprone.annotations.CanIgnoreReturnValue;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+
+/* access modifiers changed from: package-private */
+@GwtCompatible
+@ElementTypesAreNonnullByDefault
+/* loaded from: classes5.dex */
+public abstract class AbstractIterator<T> implements Iterator<T> {
+    private T next;
+    private State state = State.NOT_READY;
+
+    /* loaded from: classes5.dex */
+    public enum State {
+        READY,
+        NOT_READY,
+        DONE,
+        FAILED
+    }
+
+    private boolean tryToComputeNext() {
+        this.state = State.FAILED;
+        this.next = computeNext();
+        if (this.state == State.DONE) {
+            return false;
+        }
+        this.state = State.READY;
+        return true;
+    }
+
+    public abstract T computeNext();
+
+    @CanIgnoreReturnValue
+    public final T endOfData() {
+        this.state = State.DONE;
+        return null;
+    }
+
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        boolean z;
+        if (this.state != State.FAILED) {
+            z = true;
+        } else {
+            z = false;
+        }
+        Preconditions.checkState(z);
+        int ordinal = this.state.ordinal();
+        if (ordinal == 0) {
+            return true;
+        }
+        if (ordinal != 2) {
+            return tryToComputeNext();
+        }
+        return false;
+    }
+
+    @Override // java.util.Iterator
+    @ParametricNullness
+    public final T next() {
+        if (hasNext()) {
+            this.state = State.NOT_READY;
+            T t = (T) NullnessCasts.uncheckedCastNullableTToT(this.next);
+            this.next = null;
+            return t;
+        }
+        throw new NoSuchElementException();
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException();
+    }
+}

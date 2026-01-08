@@ -1,0 +1,315 @@
+package androidx.sqlite.db.framework;
+
+import android.content.ContentValues;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteCursor;
+import android.database.sqlite.SQLiteCursorDriver;
+import android.database.sqlite.SQLiteDatabase;
+import android.database.sqlite.SQLiteQuery;
+import android.database.sqlite.SQLiteTransactionListener;
+import android.os.CancellationSignal;
+import android.text.TextUtils;
+import android.util.Pair;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.RequiresApi;
+import androidx.sqlite.db.SimpleSQLiteQuery;
+import androidx.sqlite.db.SupportSQLiteCompat;
+import androidx.sqlite.db.SupportSQLiteDatabase;
+import androidx.sqlite.db.SupportSQLiteQuery;
+import androidx.sqlite.db.SupportSQLiteStatement;
+import com.oplus.aiunit.vision.hbd;
+import com.oplus.aiunit.vision.lda;
+import java.util.List;
+import java.util.Locale;
+
+/* access modifiers changed from: package-private */
+/* loaded from: classes.dex */
+public class FrameworkSQLiteDatabase implements SupportSQLiteDatabase {
+    private static final String[] CONFLICT_VALUES = {"", " OR ROLLBACK ", " OR ABORT ", " OR FAIL ", " OR IGNORE ", " OR REPLACE "};
+    private static final String[] EMPTY_STRING_ARRAY = new String[0];
+    private final SQLiteDatabase mDelegate;
+
+    public FrameworkSQLiteDatabase(SQLiteDatabase sQLiteDatabase) {
+        this.mDelegate = sQLiteDatabase;
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void beginTransaction() {
+        this.mDelegate.beginTransaction();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void beginTransactionNonExclusive() {
+        this.mDelegate.beginTransactionNonExclusive();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void beginTransactionWithListener(SQLiteTransactionListener sQLiteTransactionListener) {
+        this.mDelegate.beginTransactionWithListener(sQLiteTransactionListener);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void beginTransactionWithListenerNonExclusive(SQLiteTransactionListener sQLiteTransactionListener) {
+        this.mDelegate.beginTransactionWithListenerNonExclusive(sQLiteTransactionListener);
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public void close() {
+        this.mDelegate.close();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public SupportSQLiteStatement compileStatement(String str) {
+        return new FrameworkSQLiteStatement(this.mDelegate.compileStatement(str));
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public int delete(String str, String str2, Object[] objArr) {
+        String str3;
+        StringBuilder b = hbd.b("DELETE FROM ", str);
+        if (TextUtils.isEmpty(str2)) {
+            str3 = "";
+        } else {
+            str3 = lda.b(" WHERE ", str2);
+        }
+        b.append(str3);
+        SupportSQLiteStatement compileStatement = compileStatement(b.toString());
+        SimpleSQLiteQuery.bind(compileStatement, objArr);
+        return compileStatement.executeUpdateDelete();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    @RequiresApi(api = 16)
+    public void disableWriteAheadLogging() {
+        SupportSQLiteCompat.Api16Impl.disableWriteAheadLogging(this.mDelegate);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean enableWriteAheadLogging() {
+        return this.mDelegate.enableWriteAheadLogging();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void endTransaction() {
+        this.mDelegate.endTransaction();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void execPerConnectionSQL(@NonNull String str, @Nullable Object[] objArr) {
+        this.mDelegate.execPerConnectionSQL(str, objArr);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void execSQL(String str) {
+        this.mDelegate.execSQL(str);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public List<Pair<String, String>> getAttachedDbs() {
+        return this.mDelegate.getAttachedDbs();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public long getMaximumSize() {
+        return this.mDelegate.getMaximumSize();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public long getPageSize() {
+        return this.mDelegate.getPageSize();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public String getPath() {
+        return this.mDelegate.getPath();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public int getVersion() {
+        return this.mDelegate.getVersion();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean inTransaction() {
+        return this.mDelegate.inTransaction();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public long insert(String str, int i, ContentValues contentValues) {
+        return this.mDelegate.insertWithOnConflict(str, null, contentValues, i);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean isDatabaseIntegrityOk() {
+        return this.mDelegate.isDatabaseIntegrityOk();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean isDbLockedByCurrentThread() {
+        return this.mDelegate.isDbLockedByCurrentThread();
+    }
+
+    public boolean isDelegate(SQLiteDatabase sQLiteDatabase) {
+        if (this.mDelegate == sQLiteDatabase) {
+            return true;
+        }
+        return false;
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean isExecPerConnectionSQLSupported() {
+        return true;
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean isOpen() {
+        return this.mDelegate.isOpen();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean isReadOnly() {
+        return this.mDelegate.isReadOnly();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    @RequiresApi(api = 16)
+    public boolean isWriteAheadLoggingEnabled() {
+        return SupportSQLiteCompat.Api16Impl.isWriteAheadLoggingEnabled(this.mDelegate);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean needUpgrade(int i) {
+        return this.mDelegate.needUpgrade(i);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public Cursor query(String str) {
+        return query(new SimpleSQLiteQuery(str));
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    @RequiresApi(api = 16)
+    public void setForeignKeyConstraintsEnabled(boolean z) {
+        SupportSQLiteCompat.Api16Impl.setForeignKeyConstraintsEnabled(this.mDelegate, z);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void setLocale(Locale locale) {
+        this.mDelegate.setLocale(locale);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void setMaxSqlCacheSize(int i) {
+        this.mDelegate.setMaxSqlCacheSize(i);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public long setMaximumSize(long j) {
+        return this.mDelegate.setMaximumSize(j);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void setPageSize(long j) {
+        this.mDelegate.setPageSize(j);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void setTransactionSuccessful() {
+        this.mDelegate.setTransactionSuccessful();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void setVersion(int i) {
+        this.mDelegate.setVersion(i);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public int update(String str, int i, ContentValues contentValues, String str2, Object[] objArr) {
+        int i2;
+        String str3;
+        if (contentValues == null || contentValues.size() == 0) {
+            throw new IllegalArgumentException("Empty values");
+        }
+        StringBuilder sb = new StringBuilder(120);
+        sb.append("UPDATE ");
+        sb.append(CONFLICT_VALUES[i]);
+        sb.append(str);
+        sb.append(" SET ");
+        int size = contentValues.size();
+        if (objArr == null) {
+            i2 = size;
+        } else {
+            i2 = objArr.length + size;
+        }
+        Object[] objArr2 = new Object[i2];
+        int i3 = 0;
+        for (String str4 : contentValues.keySet()) {
+            if (i3 > 0) {
+                str3 = ",";
+            } else {
+                str3 = "";
+            }
+            sb.append(str3);
+            sb.append(str4);
+            objArr2[i3] = contentValues.get(str4);
+            sb.append("=?");
+            i3++;
+        }
+        if (objArr != null) {
+            for (int i4 = size; i4 < i2; i4++) {
+                objArr2[i4] = objArr[i4 - size];
+            }
+        }
+        if (!TextUtils.isEmpty(str2)) {
+            sb.append(" WHERE ");
+            sb.append(str2);
+        }
+        SupportSQLiteStatement compileStatement = compileStatement(sb.toString());
+        SimpleSQLiteQuery.bind(compileStatement, objArr2);
+        return compileStatement.executeUpdateDelete();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean yieldIfContendedSafely() {
+        return this.mDelegate.yieldIfContendedSafely();
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public void execSQL(String str, Object[] objArr) {
+        this.mDelegate.execSQL(str, objArr);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public Cursor query(String str, Object[] objArr) {
+        return query(new SimpleSQLiteQuery(str, objArr));
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public boolean yieldIfContendedSafely(long j) {
+        return this.mDelegate.yieldIfContendedSafely(j);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    public Cursor query(final SupportSQLiteQuery supportSQLiteQuery) {
+        return this.mDelegate.rawQueryWithFactory(new SQLiteDatabase.CursorFactory() { // from class: androidx.sqlite.db.framework.FrameworkSQLiteDatabase.1
+            @Override // android.database.sqlite.SQLiteDatabase.CursorFactory
+            public Cursor newCursor(SQLiteDatabase sQLiteDatabase, SQLiteCursorDriver sQLiteCursorDriver, String str, SQLiteQuery sQLiteQuery) {
+                supportSQLiteQuery.bindTo(new FrameworkSQLiteProgram(sQLiteQuery));
+                return new SQLiteCursor(sQLiteCursorDriver, str, sQLiteQuery);
+            }
+        }, supportSQLiteQuery.getSql(), EMPTY_STRING_ARRAY, null);
+    }
+
+    @Override // androidx.sqlite.db.SupportSQLiteDatabase
+    @RequiresApi(api = 16)
+    public Cursor query(final SupportSQLiteQuery supportSQLiteQuery, CancellationSignal cancellationSignal) {
+        return SupportSQLiteCompat.Api16Impl.rawQueryWithFactory(this.mDelegate, supportSQLiteQuery.getSql(), EMPTY_STRING_ARRAY, null, cancellationSignal, new SQLiteDatabase.CursorFactory() { // from class: androidx.sqlite.db.framework.FrameworkSQLiteDatabase.2
+            @Override // android.database.sqlite.SQLiteDatabase.CursorFactory
+            public Cursor newCursor(SQLiteDatabase sQLiteDatabase, SQLiteCursorDriver sQLiteCursorDriver, String str, SQLiteQuery sQLiteQuery) {
+                supportSQLiteQuery.bindTo(new FrameworkSQLiteProgram(sQLiteQuery));
+                return new SQLiteCursor(sQLiteCursorDriver, str, sQLiteQuery);
+            }
+        });
+    }
+}

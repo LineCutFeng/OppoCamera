@@ -1,0 +1,80 @@
+package com.oplus.gallery.basebiz;
+
+/* loaded from: classes8.dex */
+public final class R$layout {
+    public static final int ai_watermark_master_spring_introduction = 2131623989;
+    public static final int base_activity_common_fragment_layout = 2131624046;
+    public static final int base_activity_common_webview_layout = 2131624047;
+    public static final int base_activity_permission_guide = 2131624048;
+    public static final int base_album_item = 2131624049;
+    public static final int base_albumset_item = 2131624051;
+    public static final int base_appbar_no_divider_layout = 2131624052;
+    public static final int base_appbar_with_divider_layout = 2131624053;
+    public static final int base_appbar_with_hideable_title_divider_layout = 2131624054;
+    public static final int base_appbar_with_large_title_layout = 2131624055;
+    public static final int base_checkbox_view = 2131624056;
+    public static final int base_custom_notification_content_layout = 2131624057;
+    public static final int base_details = 2131624058;
+    public static final int base_details_rename_layout = 2131624059;
+    public static final int base_details_tab_item = 2131624060;
+    public static final int base_details_tab_item_edit = 2131624061;
+    public static final int base_dialog_photo_present_guide = 2131624062;
+    public static final int base_dialog_safe_box_chip = 2131624063;
+    public static final int base_dialog_safe_box_entry_tips = 2131624064;
+    public static final int base_dialog_spring_festival_watermark_guid = 2131624065;
+    public static final int base_editor_image_item_layout = 2131624066;
+    public static final int base_editor_menu_adjust_item_layout = 2131624067;
+    public static final int base_editor_menu_adjust_item_layout_vertical = 2131624068;
+    public static final int base_editor_menu_item_layout = 2131624069;
+    public static final int base_fragment_normal_album = 2131624070;
+    public static final int base_fragment_normal_album_set = 2131624071;
+    public static final int base_item_view_pager_guide = 2131624073;
+    public static final int base_land_dialog_safe_box_entry_tips = 2131624074;
+    public static final int base_old_hidden_collection_discontinued = 2131624075;
+    public static final int base_old_hidden_collection_discontinued_land = 2131624076;
+    public static final int base_person_albumset_item = 2131624077;
+    public static final int base_present_type_guide_child_view = 2131624078;
+    public static final int base_slot_footer_layout = 2131624079;
+    public static final int base_timeline_cloudsync_text = 2131624080;
+    public static final int base_title_item = 2131624083;
+    public static final int common_fast_scroll_button_thumb_track = 2131624114;
+    public static final int common_fast_scrollbar_thumb_track = 2131624115;
+    public static final int common_full_screen_scroller_layout = 2131624116;
+    public static final int common_gallery_scrollbar_layout = 2131624117;
+    public static final int common_toolbar_menu_item_select_cancel_button = 2131624123;
+    public static final int common_toolbar_menu_item_select_cancel_textview = 2131624124;
+    public static final int common_toolbar_menu_item_select_checkbutton = 2131624125;
+    public static final int delete_dialog_old_device_view = 2131624329;
+    public static final int item_filter_child_chip = 2131624402;
+    public static final int layout_blur_wrapper_view = 2131624409;
+    public static final int layout_cancel_button_view = 2131624410;
+    public static final int layout_main_tab_bottom_menu_container = 2131624412;
+    public static final int layout_main_tab_toolbar = 2131624413;
+    public static final int layout_multi_layer_image_view = 2131624416;
+    public static final int layout_segment_button = 2131624417;
+    public static final int main_activity_picture_extend = 2131624425;
+    public static final int main_card_case_banner_item = 2131624426;
+    public static final int main_character_album_profile_layout = 2131624427;
+    public static final int main_explorer_album_set_item = 2131624428;
+    public static final int main_fragment_all_album = 2131624429;
+    public static final int main_media_album_item_layout = 2131624432;
+    public static final int main_media_album_set_layout = 2131624433;
+    public static final int main_memories_header_view_layout = 2131624434;
+    public static final int main_tab_bottom_segment_navigation_layout = 2131624448;
+    public static final int main_tab_bottom_segment_picked_layout = 2131624449;
+    public static final int main_tab_layout = 2131624450;
+    public static final int main_timeline_filter_view = 2131624451;
+    public static final int main_timeline_questionnaire_floating_tip_view = 2131624452;
+    public static final int permission_empty_view = 2131624544;
+    public static final int permission_guide_empty_view_save = 2131624545;
+    public static final int permission_guide_empty_view_storage = 2131624546;
+    public static final int preference_header = 2131624796;
+    public static final int privacy_statement_content_horizontal = 2131624810;
+    public static final int privacy_statement_content_vertical = 2131624811;
+    public static final int privacy_statement_content_wrapper = 2131624812;
+    public static final int view_fragment_container = 2131624988;
+    public static final int view_panel_content_layout2 = 2131624989;
+
+    private R$layout() {
+    }
+}

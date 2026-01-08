@@ -1,0 +1,19 @@
+package com.oplus.aiunit.vision;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: HealthDBTableHelper.kt */
+/* loaded from: classes8.dex */
+public final class pv9 extends Lambda implements Function0<String> {
+    public static final pv9 INSTANCE = new pv9();
+
+    public pv9() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final String invoke() {
+        return "deleteHealthMediaItem, deleteList is empty!";
+    }
+}

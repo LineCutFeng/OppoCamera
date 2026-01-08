@@ -1,0 +1,9 @@
+package kotlin.reflect.jvm.internal;
+
+/* access modifiers changed from: package-private */
+/* loaded from: classes12.dex */
+public class Util {
+    public static Object getEnumConstantByName(Class<? extends Enum<?>> cls, String str) {
+        return Enum.valueOf(cls, str);
+    }
+}

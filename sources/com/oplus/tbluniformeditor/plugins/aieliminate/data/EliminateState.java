@@ -1,0 +1,24 @@
+package com.oplus.tbluniformeditor.plugins.aieliminate.data;
+
+/* loaded from: classes12.dex */
+public enum EliminateState {
+    INITIAL,
+    LAYER_RECOGNIZE_START,
+    LAYER_RECOGNIZED,
+    COMPLETING,
+    PRE_COMPLETE,
+    SUCCESS,
+    TIMEOUT,
+    CANCELED,
+    ERROR_SERVICE_BUSY,
+    ERROR_NETWORK_UNAVAILABLE,
+    ERROR_LOW_MEMORY,
+    ERROR_LOW_POWER,
+    ERROR_HIGH_TEMPERATURE,
+    ERROR_PROCESS,
+    ERROR_OVERLOAD,
+    ERROR_POWER_SAVE_MODEL,
+    ERROR_CONTENT_NOT_SUPPORT,
+    REFUSE_ELIMINATE_SELECT_INCOMPLETE_PERSON,
+    ERROR_REACH_DAY_LIMIT
+}

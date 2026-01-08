@@ -1,0 +1,30 @@
+package com.oplus.aiunit.vision;
+
+import com.oplus.aiunit.vision.glm;
+import java.util.concurrent.ConcurrentHashMap;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: TrackApi.kt */
+/* loaded from: classes11.dex */
+public final class hlm extends Lambda implements Function0<Unit> {
+    public static final hlm INSTANCE = new hlm();
+
+    public hlm() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public final void invoke() {
+        ConcurrentHashMap<Long, glm> concurrentHashMap = au4.f2090a;
+        Long[] c = au4.c();
+        if (c != null) {
+            for (Long l : c) {
+                long longValue = l.longValue();
+                glm.v.getClass();
+                glm.b.a(longValue).i().e();
+            }
+        }
+    }
+}

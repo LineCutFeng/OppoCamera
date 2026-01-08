@@ -1,0 +1,61 @@
+package com.oplus.gallery.cobox.systemdependencies.presentation.transformstrategy;
+
+import com.oplus.gallery.cobox.systemdependencies.presentation.transformstrategy.PresentationTransformStrategy;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.jvm.functions.Function4;
+import kotlin.jvm.internal.Lambda;
+
+/* compiled from: ScrollablePresentationTransformStrategy.kt */
+/* loaded from: classes8.dex */
+public final class c extends Lambda implements Function4<Float, Float, Float, Float, Float> {
+    final /* synthetic */ float $scaledLimitation;
+    final /* synthetic */ a this$0;
+
+    /* compiled from: ScrollablePresentationTransformStrategy.kt */
+    /* loaded from: classes8.dex */
+    public /* synthetic */ class a {
+
+        /* renamed from: a  reason: collision with root package name */
+        public static final /* synthetic */ int[] f13820a;
+
+        static {
+            int[] iArr = new int[PresentationTransformStrategy.ScrollDirection.values().length];
+            try {
+                iArr[PresentationTransformStrategy.ScrollDirection.HORIZONTAL.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[PresentationTransformStrategy.ScrollDirection.VERTICAL.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            f13820a = iArr;
+        }
+    }
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public c(a aVar, float f) {
+        super(4);
+        this.this$0 = aVar;
+        this.$scaledLimitation = f;
+    }
+
+    /* Return type fixed from 'java.lang.Object' to match base method */
+    /* JADX DEBUG: Method arguments types fixed to match base method, original types: [java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object] */
+    @Override // kotlin.jvm.functions.Function4
+    public /* bridge */ /* synthetic */ Float invoke(Float f, Float f2, Float f3, Float f4) {
+        return invoke(f.floatValue(), f2.floatValue(), f3.floatValue(), f4.floatValue());
+    }
+
+    public final Float invoke(float f, float f2, float f3, float f4) {
+        float f5;
+        int i = a.f13820a[this.this$0.e.d.ordinal()];
+        if (i == 1) {
+            f5 = this.$scaledLimitation;
+        } else if (i == 2) {
+            f5 = this.$scaledLimitation;
+        } else {
+            throw new NoWhenBranchMatchedException();
+        }
+        return Float.valueOf(f5);
+    }
+}

@@ -1,0 +1,289 @@
+package com.baidu.mapapi.utils.route;
+
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.text.TextUtils;
+import android.util.Log;
+import com.baidu.mapapi.CoordType;
+import com.baidu.mapapi.SDKInitializer;
+import com.baidu.mapapi.model.LatLng;
+import com.baidu.mapapi.navi.IllegalNaviArgumentException;
+import com.baidu.mapapi.utils.OpenClientUtil;
+import com.baidu.mapapi.utils.a;
+import com.baidu.mapapi.utils.poi.IllegalPoiSearchArgumentException;
+import com.baidu.mapapi.utils.route.RouteParaOption;
+import com.baidu.mapsdkplatform.comapi.util.CoordTrans;
+
+/* loaded from: classes.dex */
+public class BaiduMapRoutePlan {
+
+    /* renamed from: a  reason: collision with root package name */
+    private static boolean f782a = true;
+
+    private static void a(RouteParaOption routeParaOption, Context context, int i) {
+        String str;
+        String str2;
+        String str3;
+        StringBuilder sb = new StringBuilder("https://api.map.baidu.com/direction?origin=");
+        LatLng latLng = routeParaOption.f783a;
+        CoordType coordType = SDKInitializer.getCoordType();
+        CoordType coordType2 = CoordType.GCJ02;
+        if (coordType == coordType2 && latLng != null) {
+            latLng = CoordTrans.gcjToBaidu(latLng);
+        }
+        if (routeParaOption.f783a != null && (str3 = routeParaOption.c) != null && !str3.equals("") && latLng != null) {
+            sb.append("latlng:");
+            sb.append(latLng.latitude);
+            sb.append(",");
+            sb.append(latLng.longitude);
+            sb.append("|name:");
+            sb.append(routeParaOption.c);
+        } else if (routeParaOption.f783a == null || latLng == null) {
+            sb.append(routeParaOption.c);
+        } else {
+            sb.append(latLng.latitude);
+            sb.append(",");
+            sb.append(latLng.longitude);
+        }
+        LatLng latLng2 = routeParaOption.b;
+        if (SDKInitializer.getCoordType() == coordType2 && latLng2 != null) {
+            latLng2 = CoordTrans.gcjToBaidu(latLng2);
+        }
+        sb.append("&destination=");
+        if (routeParaOption.b != null && (str2 = routeParaOption.d) != null && !str2.equals("") && latLng2 != null) {
+            sb.append("latlng:");
+            sb.append(latLng2.latitude);
+            sb.append(",");
+            sb.append(latLng2.longitude);
+            sb.append("|name:");
+            sb.append(routeParaOption.d);
+        } else if (routeParaOption.b == null || latLng2 == null) {
+            sb.append(routeParaOption.d);
+        } else {
+            sb.append(latLng2.latitude);
+            sb.append(",");
+            sb.append(latLng2.longitude);
+        }
+        if (i == 0) {
+            str = "driving";
+        } else if (i == 1) {
+            str = "transit";
+        } else if (i != 2) {
+            str = "";
+        } else {
+            str = "walking";
+        }
+        sb.append("&mode=");
+        sb.append(str);
+        sb.append("&region=");
+        if (routeParaOption.getCityName() == null || routeParaOption.getCityName().equals("")) {
+            sb.append("全国");
+        } else {
+            sb.append(routeParaOption.getCityName());
+        }
+        sb.append("&output=html&src=");
+        sb.append(context.getPackageName());
+        Uri parse = Uri.parse(sb.toString());
+        Intent intent = new Intent();
+        intent.setAction("android.intent.action.VIEW");
+        intent.setFlags(268435456);
+        intent.setData(parse);
+        context.startActivity(intent);
+    }
+
+    public static void finish(Context context) {
+        if (context != null) {
+            a.j(context);
+        }
+    }
+
+    public static boolean openBaiduMapDrivingRoute(RouteParaOption routeParaOption, Context context) {
+        if (routeParaOption == null || context == null) {
+            throw new IllegalPoiSearchArgumentException("BDMapSDKException: para or context can not be null.");
+        }
+        String str = routeParaOption.c;
+        if (str == null && routeParaOption.f783a == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: startPoint and startName not all null.");
+        } else if (routeParaOption.d == null && routeParaOption.b == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: endPoint and endName not all null.");
+        } else if ((!TextUtils.isEmpty(str) || routeParaOption.f783a != null) && (!TextUtils.isEmpty(routeParaOption.d) || routeParaOption.b != null)) {
+            if (routeParaOption.f == null) {
+                routeParaOption.f = RouteParaOption.EBusStrategyType.bus_recommend_way;
+            }
+            int baiduMapVersion = OpenClientUtil.getBaiduMapVersion(context);
+            if (baiduMapVersion == 0) {
+                Log.e("baidumapsdk", "BaiduMap app is not installed.");
+                if (f782a) {
+                    a(routeParaOption, context, 0);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: BaiduMap app is not installed.");
+            } else if (baiduMapVersion >= 810) {
+                return a.a(routeParaOption, context, 0);
+            } else {
+                Log.e("baidumapsdk", "Baidumap app version is too lowl.Version is greater than 8.1");
+                if (f782a) {
+                    a(routeParaOption, context, 0);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: Baidumap app version is too lowl.Version is greater than 8.1");
+            }
+        } else {
+            Log.e(BaiduMapRoutePlan.class.getName(), "poi startName or endName can not be empty string while pt is null");
+            return false;
+        }
+    }
+
+    public static boolean openBaiduMapNewEnergyRoute(RouteParaOption routeParaOption, Context context) {
+        if (routeParaOption == null || context == null) {
+            throw new IllegalPoiSearchArgumentException("BDMapSDKException: para or context can not be null.");
+        }
+        String str = routeParaOption.c;
+        if (str == null && routeParaOption.f783a == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: startPoint and startName not all null.");
+        } else if (routeParaOption.d == null && routeParaOption.b == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: endPoint and endName not all null.");
+        } else if ((!TextUtils.isEmpty(str) || routeParaOption.f783a != null) && (!TextUtils.isEmpty(routeParaOption.d) || routeParaOption.b != null)) {
+            if (routeParaOption.f == null) {
+                routeParaOption.f = RouteParaOption.EBusStrategyType.bus_recommend_way;
+            }
+            int baiduMapVersion = OpenClientUtil.getBaiduMapVersion(context);
+            if (baiduMapVersion == 0) {
+                Log.e("baidumapsdk", "BaiduMap app is not installed.");
+                if (f782a) {
+                    a(routeParaOption, context, 101);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: BaiduMap app is not installed.");
+            } else if (baiduMapVersion >= 810) {
+                return a.a(routeParaOption, context, 101);
+            } else {
+                Log.e("baidumapsdk", "Baidumap app version is too lowl.Version is greater than 8.1");
+                if (f782a) {
+                    a(routeParaOption, context, 101);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: Baidumap app version is too lowl.Version is greater than 8.1");
+            }
+        } else {
+            Log.e(BaiduMapRoutePlan.class.getName(), "poi startName or endName can not be empty string while pt is null");
+            return false;
+        }
+    }
+
+    public static boolean openBaiduMapTransitRoute(RouteParaOption routeParaOption, Context context) {
+        if (routeParaOption == null || context == null) {
+            throw new IllegalPoiSearchArgumentException("BDMapSDKException: para or context can not be null.");
+        }
+        String str = routeParaOption.c;
+        if (str == null && routeParaOption.f783a == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: startPoint and startName not all null.");
+        } else if (routeParaOption.d == null && routeParaOption.b == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: endPoint and endName not all null.");
+        } else if ((!TextUtils.isEmpty(str) || routeParaOption.f783a != null) && (!TextUtils.isEmpty(routeParaOption.d) || routeParaOption.b != null)) {
+            if (routeParaOption.f == null) {
+                routeParaOption.f = RouteParaOption.EBusStrategyType.bus_recommend_way;
+            }
+            int baiduMapVersion = OpenClientUtil.getBaiduMapVersion(context);
+            if (baiduMapVersion == 0) {
+                Log.e("baidumapsdk", "BaiduMap app is not installed.");
+                if (f782a) {
+                    a(routeParaOption, context, 1);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: BaiduMap app is not installed.");
+            } else if (baiduMapVersion >= 810) {
+                return a.a(routeParaOption, context, 1);
+            } else {
+                Log.e("baidumapsdk", "Baidumap app version is too lowl.Version is greater than 8.1");
+                if (f782a) {
+                    a(routeParaOption, context, 1);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: Baidumap app version is too lowl.Version is greater than 8.1");
+            }
+        } else {
+            Log.e(BaiduMapRoutePlan.class.getName(), "poi startName or endName can not be empty string while pt is null");
+            return false;
+        }
+    }
+
+    public static boolean openBaiduMapTruckRoute(RouteParaOption routeParaOption, Context context) {
+        if (routeParaOption == null || context == null) {
+            throw new IllegalPoiSearchArgumentException("BDMapSDKException: para or context can not be null.");
+        }
+        String str = routeParaOption.c;
+        if (str == null && routeParaOption.f783a == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: startPoint and startName not all null.");
+        } else if (routeParaOption.d == null && routeParaOption.b == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: endPoint and endName not all null.");
+        } else if ((!TextUtils.isEmpty(str) || routeParaOption.f783a != null) && (!TextUtils.isEmpty(routeParaOption.d) || routeParaOption.b != null)) {
+            if (routeParaOption.f == null) {
+                routeParaOption.f = RouteParaOption.EBusStrategyType.bus_recommend_way;
+            }
+            int baiduMapVersion = OpenClientUtil.getBaiduMapVersion(context);
+            if (baiduMapVersion == 0) {
+                Log.e("baidumapsdk", "BaiduMap app is not installed.");
+                if (f782a) {
+                    a(routeParaOption, context, 7);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: BaiduMap app is not installed.");
+            } else if (baiduMapVersion >= 810) {
+                return a.a(routeParaOption, context, 102);
+            } else {
+                Log.e("baidumapsdk", "Baidumap app version is too lowl.Version is greater than 8.1");
+                if (f782a) {
+                    a(routeParaOption, context, 7);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: Baidumap app version is too lowl.Version is greater than 8.1");
+            }
+        } else {
+            Log.e(BaiduMapRoutePlan.class.getName(), "poi startName or endName can not be empty string while pt is null");
+            return false;
+        }
+    }
+
+    public static boolean openBaiduMapWalkingRoute(RouteParaOption routeParaOption, Context context) {
+        if (routeParaOption == null || context == null) {
+            throw new IllegalPoiSearchArgumentException("BDMapSDKException: para or context can not be null.");
+        }
+        String str = routeParaOption.c;
+        if (str == null && routeParaOption.f783a == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: startPoint and startName not all null.");
+        } else if (routeParaOption.d == null && routeParaOption.b == null) {
+            throw new IllegalNaviArgumentException("BDMapSDKException: endPoint and endName not all null.");
+        } else if ((!TextUtils.isEmpty(str) || routeParaOption.f783a != null) && (!TextUtils.isEmpty(routeParaOption.d) || routeParaOption.b != null)) {
+            if (routeParaOption.f == null) {
+                routeParaOption.f = RouteParaOption.EBusStrategyType.bus_recommend_way;
+            }
+            int baiduMapVersion = OpenClientUtil.getBaiduMapVersion(context);
+            if (baiduMapVersion == 0) {
+                Log.e("baidumapsdk", "BaiduMap app is not installed.");
+                if (f782a) {
+                    a(routeParaOption, context, 2);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: BaiduMap app is not installed.");
+            } else if (baiduMapVersion >= 810) {
+                return a.a(routeParaOption, context, 2);
+            } else {
+                Log.e("baidumapsdk", "Baidumap app version is too lowl.Version is greater than 8.1");
+                if (f782a) {
+                    a(routeParaOption, context, 2);
+                    return true;
+                }
+                throw new IllegalPoiSearchArgumentException("BDMapSDKException: Baidumap app version is too lowl.Version is greater than 8.1");
+            }
+        } else {
+            Log.e(BaiduMapRoutePlan.class.getName(), "poi startName or endName can not be empty string while pt is null");
+            return false;
+        }
+    }
+
+    public static void setSupportWebRoute(boolean z) {
+        f782a = z;
+    }
+}

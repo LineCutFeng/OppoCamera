@@ -1,0 +1,144 @@
+package com.oplus.aiunit.vision;
+
+import android.content.Context;
+import android.os.Build;
+import com.oplus.gallery.framework.datatmp.R$array;
+import java.util.Set;
+import kotlin.Lazy;
+import kotlin.LazyKt;
+import kotlin.Result;
+import kotlin.ResultKt;
+import kotlin.collections.ArraysKt;
+import kotlin.collections.CollectionsKt;
+import kotlin.collections.SetsKt;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Lambda;
+import kotlin.text.StringsKt__StringsKt;
+
+/* compiled from: GroupPhotoSwitchManager.kt */
+/* loaded from: classes8.dex */
+public final class wf9 {
+    public static final Lazy<Set<String>> d = LazyKt.lazy(a.INSTANCE);
+
+    /* renamed from: a  reason: collision with root package name */
+    public final Lazy f11673a = LazyKt.lazy(new d(this));
+    public final Lazy b = LazyKt.lazy(c.INSTANCE);
+    public final Lazy c = LazyKt.lazy(new b(this));
+
+    /* compiled from: GroupPhotoSwitchManager.kt */
+    /* loaded from: classes8.dex */
+    public static final class a extends Lambda implements Function0<Set<? extends String>> {
+        public static final a INSTANCE = new a();
+
+        /* compiled from: GroupPhotoSwitchManager.kt */
+        /* renamed from: com.oplus.aiunit.vision.wf9$a$a  reason: collision with other inner class name */
+        /* loaded from: classes8.dex */
+        public static final class C0534a extends Lambda implements Function0<String> {
+            public static final C0534a INSTANCE = new C0534a();
+
+            public C0534a() {
+                super(0);
+            }
+
+            @Override // kotlin.jvm.functions.Function0
+            public final String invoke() {
+                return "failed to get default deviceModelBlacklist, feature [GroupPhoto] might be enabled on the forbidden device.";
+            }
+        }
+
+        public a() {
+            super(0);
+        }
+
+        /* Return type fixed from 'java.util.Set<java.lang.String>' to match base method */
+        @Override // kotlin.jvm.functions.Function0
+        public final Set<? extends String> invoke() {
+            Object obj;
+            Lazy<Set<String>> lazy = wf9.d;
+            try {
+                Result.Companion companion = Result.Companion;
+                Context context = zt4.f13129a;
+                if (context == null) {
+                    Intrinsics.throwUninitializedPropertyAccessException("context");
+                    context = null;
+                }
+                obj = Result.m99constructorimpl(ArraysKt.toSet(qxi.i(R$array.group_photo_default_device_model_blacklist, context)));
+            } catch (Throwable th) {
+                Result.Companion companion2 = Result.Companion;
+                obj = Result.m99constructorimpl(ResultKt.createFailure(th));
+            }
+            if (Result.m102exceptionOrNullimpl(obj) != null) {
+                kg8.u("GroupPhotoSwitchManager", null, C0534a.INSTANCE, 2);
+            }
+            obj = SetsKt.emptySet();
+            if (Result.m105isFailureimpl(obj)) {
+            }
+            return (Set) obj;
+        }
+    }
+
+    /* compiled from: GroupPhotoSwitchManager.kt */
+    /* loaded from: classes8.dex */
+    public static final class b extends Lambda implements Function0<Set<? extends String>> {
+        final /* synthetic */ wf9 this$0;
+
+        /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+        public b(wf9 wf9) {
+            super(0);
+            this.this$0 = wf9;
+        }
+
+        /* Return type fixed from 'java.util.Set<java.lang.String>' to match base method */
+        @Override // kotlin.jvm.functions.Function0
+        public final Set<? extends String> invoke() {
+            wf9 wf9 = this.this$0;
+            Lazy<Set<String>> lazy = wf9.d;
+            wf9.getClass();
+            Set<? extends String> set = null;
+            Object c = po3.c(po3.f8587a, "module_group_photo", "string_device_model_blacklist", null, 12);
+            String str = c instanceof String ? (String) c : null;
+            if (!(str == null || str.length() == 0)) {
+                set = CollectionsKt.toSet(StringsKt__StringsKt.split$default(str, new String[]{","}, false, 0, 6, (Object) null));
+            }
+            return set == null ? wf9.d.getValue() : set;
+        }
+    }
+
+    /* compiled from: GroupPhotoSwitchManager.kt */
+    /* loaded from: classes8.dex */
+    public static final class c extends Lambda implements Function0<Boolean> {
+        public static final c INSTANCE = new c();
+
+        public c() {
+            super(0);
+        }
+
+        @Override // kotlin.jvm.functions.Function0
+        public final Boolean invoke() {
+            Boolean bool = null;
+            Object c = po3.c(po3.f8587a, "module_group_photo", "boolean_main_switch", null, 12);
+            if (c instanceof Boolean) {
+                bool = (Boolean) c;
+            }
+            return Boolean.valueOf(bool != null ? bool.booleanValue() : true);
+        }
+    }
+
+    /* compiled from: GroupPhotoSwitchManager.kt */
+    /* loaded from: classes8.dex */
+    public static final class d extends Lambda implements Function0<Boolean> {
+        final /* synthetic */ wf9 this$0;
+
+        /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+        public d(wf9 wf9) {
+            super(0);
+            this.this$0 = wf9;
+        }
+
+        @Override // kotlin.jvm.functions.Function0
+        public final Boolean invoke() {
+            return Boolean.valueOf(((Boolean) this.this$0.b.getValue()).booleanValue() && !((Set) this.this$0.c.getValue()).contains(Build.MODEL));
+        }
+    }
+}

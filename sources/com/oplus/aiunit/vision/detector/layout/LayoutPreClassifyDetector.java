@@ -1,0 +1,44 @@
+package com.oplus.aiunit.vision.detector.layout;
+
+import android.content.Context;
+import com.oplus.aiunit.core.base.BitmapInputSlot;
+import com.oplus.aiunit.core.base.FrameDetector;
+import com.oplus.aiunit.core.base.FrameOutputSlot;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: LayoutPreClassifyDetector.kt */
+@Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0005\u0018\u0000 \t2\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u0001:\u0001\tB\r\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0002\u0010\u0006J\b\u0010\u0007\u001a\u00020\u0002H\u0016J\b\u0010\b\u001a\u00020\u0003H\u0016¨\u0006\n"}, d2 = {"Lcom/oplus/aiunit/vision/detector/layout/LayoutPreClassifyDetector;", "Lcom/oplus/aiunit/core/base/FrameDetector;", "Lcom/oplus/aiunit/core/base/BitmapInputSlot;", "Lcom/oplus/aiunit/core/base/FrameOutputSlot;", "context", "Landroid/content/Context;", "(Landroid/content/Context;)V", "createInputSlot", "createOutputSlot", "Companion", "aiunit.sdk.vision_release"}, k = 1, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes7.dex */
+public final class LayoutPreClassifyDetector extends FrameDetector<BitmapInputSlot, FrameOutputSlot> {
+    public static final Companion Companion = new Companion(null);
+
+    /* compiled from: LayoutPreClassifyDetector.kt */
+    @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\b\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002R\u000e\u0010\u0003\u001a\u00020\u0004XT¢\u0006\u0002\n\u0000¨\u0006\u0005"}, d2 = {"Lcom/oplus/aiunit/vision/detector/layout/LayoutPreClassifyDetector$Companion;", "", "()V", "TAG", "", "aiunit.sdk.vision_release"}, k = 1, mv = {1, 9, 0}, xi = 48)
+    /* loaded from: classes7.dex */
+    public static final class Companion {
+        public Companion() {
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+    }
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public LayoutPreClassifyDetector(Context context) {
+        super(context, "image_layout_pre_classify");
+        Intrinsics.checkNotNullParameter(context, "context");
+    }
+
+    @Override // com.oplus.aiunit.core.base.FrameDetector, com.oplus.aiunit.core.base.AIDetector
+    public FrameOutputSlot createOutputSlot() {
+        return new FrameOutputSlot(this);
+    }
+
+    @Override // com.oplus.aiunit.core.base.FrameDetector, com.oplus.aiunit.core.base.AIDetector
+    public BitmapInputSlot createInputSlot() {
+        return new BitmapInputSlot(this);
+    }
+}

@@ -1,0 +1,84 @@
+package com.baidu.mshield.rp;
+
+import android.content.Context;
+import com.baidu.mshield.utility.a;
+import com.baidu.mshield.utility.b;
+
+/* loaded from: classes.dex */
+public class Report {
+    private static Report mReporter;
+    private Context mContext;
+
+    private Report(Context context) {
+        this.mContext = context.getApplicationContext();
+    }
+
+    public static synchronized Report getInstance(Context context) {
+        Report report;
+        synchronized (Report.class) {
+            if (mReporter == null) {
+                mReporter = new Report(context);
+            }
+            report = mReporter;
+        }
+        return report;
+    }
+
+    public void fr() {
+        try {
+            b.a(this.mContext).a();
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void i(String str, String str2, String str3, String str4, String str5) {
+        try {
+            a.a(this.mContext, str, str2, str3, str4, str5);
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void n() {
+        try {
+            b.a(this.mContext).c();
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void r(boolean z) {
+        try {
+            b.a(this.mContext).a(z);
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void s(String str) {
+        try {
+            com.baidu.mshield.b.c.a.b("send log : " + str);
+            a.b(this.mContext, str);
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void sr(String str) {
+        try {
+            com.baidu.mshield.b.c.a.b("send log : " + str);
+            b.a(this.mContext).a(str);
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+
+    public void w(String str) {
+        try {
+            a.a(this.mContext, str);
+        } catch (Throwable th) {
+            a.a(th);
+        }
+    }
+}

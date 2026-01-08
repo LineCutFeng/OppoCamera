@@ -1,0 +1,56 @@
+package com.oplus.gallery.addon.oshare;
+
+import android.content.Intent;
+import com.oplus.aiunit.vision.q8j;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+
+/* compiled from: OShareServiceManager.kt */
+@Metadata(d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H@"}, d2 = {"Lkotlinx/coroutines/CoroutineScope;", "", "<anonymous>"}, k = 3, mv = {1, 9, 0})
+@DebugMetadata(c = "com.oplus.gallery.addon.oshare.OShareServiceManager$sendData$1", f = "OShareServiceManager.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes6.dex */
+public final class OShareServiceManager$sendData$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    final /* synthetic */ OplusOshareDeviceWrapper $device;
+    final /* synthetic */ Intent $intent;
+    int label;
+    final /* synthetic */ OShareServiceManager this$0;
+
+    /* JADX INFO: 'super' call moved to the top of the method (can break code semantics) */
+    public OShareServiceManager$sendData$1(OShareServiceManager oShareServiceManager, Intent intent, OplusOshareDeviceWrapper oplusOshareDeviceWrapper, Continuation<? super OShareServiceManager$sendData$1> continuation) {
+        super(2, continuation);
+        this.this$0 = oShareServiceManager;
+        this.$intent = intent;
+        this.$device = oplusOshareDeviceWrapper;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new OShareServiceManager$sendData$1(this.this$0, this.$intent, this.$device, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label == 0) {
+            ResultKt.throwOnFailure(obj);
+            boolean isSendOn = this.this$0.oShareServiceUtil.isSendOn();
+            q8j.e("OShareServiceManager", "[sendData] intent = " + this.$intent + " , device = " + this.$device + " , isInitiated = " + this.this$0.isInitiated + " , isOShareSendOn = " + isSendOn);
+            if ((this.this$0.isInitiated) && isSendOn) {
+                this.this$0.oShareServiceUtil.sendData(this.$intent, this.$device.getDevice());
+            }
+            return Unit.INSTANCE;
+        }
+        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+    }
+
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((OShareServiceManager$sendData$1) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+}

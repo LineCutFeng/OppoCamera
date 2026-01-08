@@ -1,0 +1,82 @@
+package com.oplus.gallery.framework.abilities.watermark.masterstyle;
+
+import kotlin.Metadata;
+
+/* compiled from: WatermarkElement.kt */
+@Metadata(d1 = {"\u0000\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u0006\n\u0002\u0010\u000e\n\u0002\bC\"\u000e\u0010\u0000\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0002\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0003\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0004\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0005\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0006\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0007\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\t\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\n\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\u000b\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\f\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\r\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\u000e\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010\u000f\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0010\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0011\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0012\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0013\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0014\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0015\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0016\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0017\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0018\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u0019\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001a\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001b\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001c\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001d\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001e\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\u001f\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010 \u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010!\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010\"\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010#\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010$\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010%\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010&\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010'\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010(\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010)\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010*\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010+\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010,\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010-\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010.\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010/\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u00100\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00101\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00102\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00103\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00104\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00105\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00106\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00107\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00108\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u00109\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010:\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010;\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010<\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010=\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010>\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010?\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010@\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010A\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010B\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010C\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010D\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010E\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010F\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010G\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010H\u001a\u00020\u0001XT¢\u0006\u0002\n\u0000\"\u000e\u0010I\u001a\u00020\bXT¢\u0006\u0002\n\u0000\"\u000e\u0010J\u001a\u00020\bXT¢\u0006\u0002\n\u0000¨\u0006K"}, d2 = {"BITMAP_TYPE_COLOR_CARD", "", "BITMAP_TYPE_FILEPATH", "BITMAP_TYPE_NONE", "BITMAP_TYPE_PROVIDER", "BITMAP_TYPE_RES_NAME", "BITMAP_TYPE_URL", "BOTTOM_HORIZONTAL_CENTER", "", "CENTER", "CONTENT_TYPE_ELEMENTS", "CONTENT_TYPE_IMAGE", "CONTENT_TYPE_SHAPE", "CONTENT_TYPE_SPACE", "CONTENT_TYPE_TEXT", "FONT_FILE_TYPE_OTF", "FONT_FILE_TYPE_TTC", "FONT_FILE_TYPE_TTF", "FONT_STYLE_NONE", "FONT_TYPE_FILE_NAME", "FONT_TYPE_FILE_PATH", "FONT_TYPE_URL", "FONT_WEIGHT_BLACK", "FONT_WEIGHT_BOLD", "FONT_WEIGHT_EXTRA_BOLD", "FONT_WEIGHT_EXTRA_LIGHT", "FONT_WEIGHT_LIGHT", "FONT_WEIGHT_MEDIUM", "FONT_WEIGHT_NORMAL", "FONT_WEIGHT_SEMI_BOLD", "FONT_WEIGHT_THIN", "GRADIENT_TYPE_LINEAR", "GRADIENT_TYPE_NONE", "GRADIENT_TYPE_RADIAL", "GRADIENT_TYPE_SWEEP", "HORIZONTAL_CENTER", "LEFT_BOTTOM", "LEFT_TOP", "LEFT_VERTICAL_CENTER", "RIGHT_BOTTOM", "RIGHT_TOP", "RIGHT_VERTICAL_CENTER", "SCALE_TYPE_CENTER", "SCALE_TYPE_CENTER_CROP", "SCALE_TYPE_CENTER_INSIDE", "SCALE_TYPE_FIT_CENTER", "SCALE_TYPE_FIT_END", "SCALE_TYPE_FIT_START", "SHAPE_CIRCLE", "SHAPE_RECTANGLE", "SOURCE_PART_F_TITLE", "SOURCE_PART_F_VALUE", "SOURCE_PART_ISO_TITLE", "SOURCE_PART_ISO_VALUE", "SOURCE_PART_MM_TITLE", "SOURCE_PART_MM_VALUE", "SOURCE_PART_NONE", "SOURCE_PART_S_TITLE", "SOURCE_PART_S_VALUE", "SPACE_USE_BOTTOM_ALIGN", "SPACE_USE_LEFT_ALIGN", "SPACE_USE_OCCUPY", "SPACE_USE_RIGHT_ALIGN", "SPACE_USE_TOP_ALIGN", "TEXT_SOURCE_CUSTOM", "TEXT_SOURCE_FILTER", "TEXT_SOURCE_GREETING", "TEXT_SOURCE_IMAGE_PARAMS", "TEXT_SOURCE_LOCATION", "TEXT_SOURCE_MODEL", "TEXT_SOURCE_NONE", "TEXT_SOURCE_TIME", "TEXT_SOURCE_TIME_LOCATION", "TOP_HORIZONTAL_CENTER", "VERTICAL_CENTER", "abilityapi_opporealmeDeviceallDomesticApilevelallRelease"}, k = 2, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes9.dex */
+public final class WatermarkElementKt {
+    public static final int BITMAP_TYPE_COLOR_CARD = 4;
+    public static final int BITMAP_TYPE_FILEPATH = 1;
+    public static final int BITMAP_TYPE_NONE = -1;
+    public static final int BITMAP_TYPE_PROVIDER = 3;
+    public static final int BITMAP_TYPE_RES_NAME = 0;
+    public static final int BITMAP_TYPE_URL = 2;
+    public static final String BOTTOM_HORIZONTAL_CENTER = "bottomHorCenter";
+    public static final String CENTER = "center";
+    public static final String CONTENT_TYPE_ELEMENTS = "elements";
+    public static final String CONTENT_TYPE_IMAGE = "image";
+    public static final String CONTENT_TYPE_SHAPE = "shape";
+    public static final String CONTENT_TYPE_SPACE = "space";
+    public static final String CONTENT_TYPE_TEXT = "text";
+    public static final int FONT_FILE_TYPE_OTF = 2;
+    public static final int FONT_FILE_TYPE_TTC = 0;
+    public static final int FONT_FILE_TYPE_TTF = 1;
+    public static final int FONT_STYLE_NONE = -1;
+    public static final int FONT_TYPE_FILE_NAME = 1;
+    public static final int FONT_TYPE_FILE_PATH = 0;
+    public static final int FONT_TYPE_URL = 2;
+    public static final int FONT_WEIGHT_BLACK = 900;
+    public static final int FONT_WEIGHT_BOLD = 700;
+    public static final int FONT_WEIGHT_EXTRA_BOLD = 800;
+    public static final int FONT_WEIGHT_EXTRA_LIGHT = 200;
+    public static final int FONT_WEIGHT_LIGHT = 300;
+    public static final int FONT_WEIGHT_MEDIUM = 500;
+    public static final int FONT_WEIGHT_NORMAL = 400;
+    public static final int FONT_WEIGHT_SEMI_BOLD = 600;
+    public static final int FONT_WEIGHT_THIN = 100;
+    public static final int GRADIENT_TYPE_LINEAR = 0;
+    public static final int GRADIENT_TYPE_NONE = -1;
+    public static final int GRADIENT_TYPE_RADIAL = 1;
+    public static final int GRADIENT_TYPE_SWEEP = 2;
+    public static final String HORIZONTAL_CENTER = "horCenter";
+    public static final String LEFT_BOTTOM = "leftBottom";
+    public static final String LEFT_TOP = "leftTop";
+    public static final String LEFT_VERTICAL_CENTER = "leftVerticalCenter";
+    public static final String RIGHT_BOTTOM = "rightBottom";
+    public static final String RIGHT_TOP = "rightTop";
+    public static final String RIGHT_VERTICAL_CENTER = "rightVerticalCenter";
+    public static final int SCALE_TYPE_CENTER = 0;
+    public static final int SCALE_TYPE_CENTER_CROP = 1;
+    public static final int SCALE_TYPE_CENTER_INSIDE = 2;
+    public static final int SCALE_TYPE_FIT_CENTER = 3;
+    public static final int SCALE_TYPE_FIT_END = 5;
+    public static final int SCALE_TYPE_FIT_START = 4;
+    public static final String SHAPE_CIRCLE = "circle";
+    public static final String SHAPE_RECTANGLE = "rectangle";
+    public static final String SOURCE_PART_F_TITLE = "ISOTitle";
+    public static final String SOURCE_PART_F_VALUE = "ISOValue";
+    public static final String SOURCE_PART_ISO_TITLE = "ISOTitle";
+    public static final String SOURCE_PART_ISO_VALUE = "ISOValue";
+    public static final String SOURCE_PART_MM_TITLE = "ISOTitle";
+    public static final String SOURCE_PART_MM_VALUE = "ISOValue";
+    public static final String SOURCE_PART_NONE = "None";
+    public static final String SOURCE_PART_S_TITLE = "ISOTitle";
+    public static final String SOURCE_PART_S_VALUE = "ISOValue";
+    public static final String SPACE_USE_BOTTOM_ALIGN = "bottomAlign";
+    public static final String SPACE_USE_LEFT_ALIGN = "leftAlign";
+    public static final String SPACE_USE_OCCUPY = "occupy";
+    public static final String SPACE_USE_RIGHT_ALIGN = "rightAlign";
+    public static final String SPACE_USE_TOP_ALIGN = "topAlign";
+    public static final int TEXT_SOURCE_CUSTOM = 6;
+    public static final int TEXT_SOURCE_FILTER = 7;
+    public static final int TEXT_SOURCE_GREETING = 5;
+    public static final int TEXT_SOURCE_IMAGE_PARAMS = 1;
+    public static final int TEXT_SOURCE_LOCATION = 4;
+    public static final int TEXT_SOURCE_MODEL = 0;
+    public static final int TEXT_SOURCE_NONE = -1;
+    public static final int TEXT_SOURCE_TIME = 3;
+    public static final int TEXT_SOURCE_TIME_LOCATION = 2;
+    public static final String TOP_HORIZONTAL_CENTER = "topHorCenter";
+    public static final String VERTICAL_CENTER = "verticalCenter";
+}
